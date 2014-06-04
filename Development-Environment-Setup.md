@@ -13,7 +13,7 @@
 3. Install maven (on Mac OS with homebrew: brew install mvn)
 
 
-# Setup the development environment #
+# Setup for development #
 
 
 1. Download Liferay 6.2 bundled with Tomcat (Community Edition) from http://www.liferay.com/downloads/liferay-portal/available-releases
