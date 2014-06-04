@@ -144,7 +144,7 @@
     XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.sh
     ```
 
-Follow the server logs:
+    Follow the server logs:
 
     ```
     tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
