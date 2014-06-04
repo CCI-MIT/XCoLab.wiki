@@ -1,4 +1,4 @@
-# Required software before setup #
+# Required Software #
 
 1. Install Java JDK 7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
@@ -13,7 +13,7 @@
 3. Install maven (on Mac OS with homebrew: brew install mvn)
 
 
-# Setup for development #
+# Setup for Development #
 
 
 1. Download Liferay 6.2 bundled with Tomcat (Community Edition) from http://www.liferay.com/downloads/liferay-portal/available-releases
