@@ -5,15 +5,15 @@
 2. Determine the Java home directory path (under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure).
  Update your profile file to export your Java home directory env variable:
 
-```
-nano ~/.profile
-```
+    ```
+    nano ~/.profile
+    ```
 
 Add the line:
 
-```
-export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
-```
+    ```
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
+    ```
 
 3. Install maven (on Mac OS with homebrew: `brew install mvn`)
 
@@ -32,63 +32,61 @@ export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
 
 5. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
 
-```
-XCOLAB_SRC
-XCOLAB_SRC/taglibs
-XCOLAB_SRC/themes
-XCOLAB_SRC/services
-XCOLAB_SRC/portlets
-XCOLAB_SRC/hooks
-XCOLAB_SRC/layouts
-```
+    ```
+    XCOLAB_SRC
+    XCOLAB_SRC/taglibs
+    XCOLAB_SRC/themes
+    XCOLAB_SRC/services
+    XCOLAB_SRC/portlets
+    XCOLAB_SRC/hooks
+    XCOLAB_SRC/layouts
+    ```
 
 
 6. Install plansProposalsFacade-service
 
-```
-cd XCOLAB_SRC/services/plansProposalsFacade
-mvn install -N
-```
-
-```
-cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet-service
-mvn compile package install
-```
+    ```
+    cd XCOLAB_SRC/services/plansProposalsFacade
+    mvn install -N
+    
+    cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet-service
+    mvn compile package install
+    ```
 
 7. install common taglibs/libraries
-```
-cd XCOLAB_SRC/taglibs/colabIceFacelets
-mvn compile package install
+    ```
+    cd XCOLAB_SRC/taglibs/colabIceFacelets
+    mvn compile package install
 
-cd XCOLAB_SRC/taglibs/colabJspTags
-mvn compile package install
-```
+    cd XCOLAB_SRC/taglibs/colabJspTags
+    mvn compile package install
+    ```
 
 8. 
-```
-cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
-mvn compile package liferay:deploy 
-```
+    ```
+    cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
+    mvn compile package liferay:deploy 
+    ```
 
 if you get an mvn compilation error while invoking the command disable the executio of tests,    
 i.e. mvn compile package liferay:deploy -DskipTests=true
 
 9. Install theme, layout tmpl and hooks
-```
-cd XCOLAB_SRC/themes/climatecolab-theme
-mvn compile package liferay:deploy
+    ```
+    cd XCOLAB_SRC/themes/climatecolab-theme
+    mvn compile package liferay:deploy
 
-cd XCOLAB_SRC/layouts/climatecolab-layout
-mvn compile package liferay:deploy
+    cd XCOLAB_SRC/layouts/climatecolab-layout
+    mvn compile package liferay:deploy
 
-cd XCOLAB_SRC/hooks/climatecolab-hooks
-mvn compile package liferay:deploy
-```
+    cd XCOLAB_SRC/hooks/climatecolab-hooks
+    mvn compile package liferay:deploy
+    ```
 
 10. Install all portlets
-```
-cd XCOLAB_SRC/portlets
-```
+    ```
+    cd XCOLAB_SRC/portlets
+    ```
 
 for each PORTLET go to PORTLET directory and execute
 mvn compile package liferay:deploy
