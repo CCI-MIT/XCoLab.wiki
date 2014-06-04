@@ -5,7 +5,9 @@
 2. Determine the Java home directory path (under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure).
  Update your profile file to export your Java home directory env variable:
 
+```
      nano ~/.profile
+```
 
  Add the line:
 
