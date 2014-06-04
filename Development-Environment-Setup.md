@@ -9,7 +9,7 @@
     nano ~/.profile
     ```
 
-Add the line:
+    Add the line:
 
     ```
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
@@ -62,7 +62,7 @@ Add the line:
     mvn compile package install
     ```
 
-8. 
+8. Install plansProposalFacade-portlet
     ```
     cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
     mvn compile package liferay:deploy 
@@ -116,7 +116,7 @@ Add the line:
 
 11. Copy `XCOLAB_SRC/conf/portal-ext.properties` to `XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes`
 
-12. 
+12. Copy images
 
     ```
     mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
