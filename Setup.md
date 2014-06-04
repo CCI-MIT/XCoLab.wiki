@@ -13,7 +13,7 @@
 3. Install maven (on Mac OS with homebrew: brew install mvn)
 
 
-# How to set up XCoLab development environment #
+# Setup the development environment #
 
 
 1. Download Liferay 6.2 bundled with Tomcat (Community Edition) from http://www.liferay.com/downloads/liferay-portal/available-releases
