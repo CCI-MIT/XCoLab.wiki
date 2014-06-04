@@ -6,12 +6,14 @@
  Update your profile file to export your Java home directory env variable:
 
 ```
-     nano ~/.profile
+nano ~/.profile
 ```
 
- Add the line:
+Add the line:
 
-     export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
+```
+export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
+```
 
 3. Install maven (on Mac OS with homebrew: `brew install mvn`)
 
@@ -29,77 +31,100 @@
 
 
 5. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
-    XCOLAB_SRC
-    XCOLAB_SRC/taglibs
-    XCOLAB_SRC/themes
-    XCOLAB_SRC/services
-    XCOLAB_SRC/portlets
-    XCOLAB_SRC/hooks
-    XCOLAB_SRC/layouts
+
+```
+XCOLAB_SRC
+XCOLAB_SRC/taglibs
+XCOLAB_SRC/themes
+XCOLAB_SRC/services
+XCOLAB_SRC/portlets
+XCOLAB_SRC/hooks
+XCOLAB_SRC/layouts
+```
+
 
 6. Install plansProposalsFacade-service
 
-    cd XCOLAB_SRC/services/plansProposalsFacade
-    mvn install -N
+```
+cd XCOLAB_SRC/services/plansProposalsFacade
+mvn install -N
+```
 
-    cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet-service
-    mvn compile package install
+```
+cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet-service
+mvn compile package install
+```
 
 7. install common taglibs/libraries
-    cd XCOLAB_SRC/taglibs/colabIceFacelets
-    mvn compile package install
+```
+cd XCOLAB_SRC/taglibs/colabIceFacelets
+mvn compile package install
 
-    cd XCOLAB_SRC/taglibs/colabJspTags
-    mvn compile package install
+cd XCOLAB_SRC/taglibs/colabJspTags
+mvn compile package install
+```
 
 8. 
-    cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
-    mvn compile package liferay:deploy 
+```
+cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
+mvn compile package liferay:deploy 
+```
 
 if you get an mvn compilation error while invoking the command disable the executio of tests,    
 i.e. mvn compile package liferay:deploy -DskipTests=true
 
 9. Install theme, layout tmpl and hooks
-    cd XCOLAB_SRC/themes/climatecolab-theme
-    mvn compile package liferay:deploy
+```
+cd XCOLAB_SRC/themes/climatecolab-theme
+mvn compile package liferay:deploy
 
-    cd XCOLAB_SRC/layouts/climatecolab-layout
-    mvn compile package liferay:deploy
+cd XCOLAB_SRC/layouts/climatecolab-layout
+mvn compile package liferay:deploy
 
-    cd XCOLAB_SRC/hooks/climatecolab-hooks
-    mvn compile package liferay:deploy
+cd XCOLAB_SRC/hooks/climatecolab-hooks
+mvn compile package liferay:deploy
+```
 
 10. Install all portlets
-    cd XCOLAB_SRC/portlets
+```
+cd XCOLAB_SRC/portlets
+```
 
 for each PORTLET go to PORTLET directory and execute
 mvn compile package liferay:deploy
 
 
-(ie you can use following bash script)
-    for D in *; do
-      if [ -d "${D}" ]; then
-          cd $D
-    	pwd
-    	mvn compile package liferay:deploy
-    	cd ..
-      fi
-    done
+(ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deplyALL.sh`)
+
+```
+for D in *; do
+  if [ -d "${D}" ]; then
+      cd $D
+	pwd
+	mvn compile package liferay:deploy
+	cd ..
+  fi
+done
+```
 
 
 10. Edit file `XCOLAB_BUNDLES_DIR/tomcat-xxx/conf/context.xml`
 
 inside <Context></Context> add definition of jdbc/LiferayPool resource, IE: 
 
-    <Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
+```
+<Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
+```
 
 
 11. Copy `XCOLAB_SRC/conf/portal-ext.properties` to `XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes`
 
 12. 
 
-    mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
-    copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
+```
+mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
+copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
+```
 
 13. Import database dump. set up db user & password (if you used the supplied <context/> it is liferay:liferay). 
 
@@ -107,8 +132,10 @@ inside <Context></Context> add definition of jdbc/LiferayPool resource, IE:
 
 15. Unzip simulation client lib into `XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext`
 
-    cd XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext
-    unzip XCOLAB_SRC/other/simulation-client.zip 
+```
+cd XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext
+unzip XCOLAB_SRC/other/simulation-client.zip 
+```
 
 16. Download `document_library.zip` and unpack it in `XCOLAB_BUNDLES_DIR/data`
 
@@ -116,11 +143,15 @@ inside <Context></Context> add definition of jdbc/LiferayPool resource, IE:
 
 18. Run the server:
 
-    XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.sh
+```
+XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.sh
+```
 
 Follow the server logs:
 
-    tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
+```
+tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
+```
 
 If you get the following exception: "The database contains changes from a previous upgrade attempt that failed.", modify the `Release_` MySQL table and set the `state_` column of all rows to 0.
 If you get an error that another version of Liferay is to be deployed, in the `Release_` Table change the column `buildNumber` of the row with `releaseid` = 1 according to your version of Liferay (e.g. 6201 for Liferay 6.2.1)
