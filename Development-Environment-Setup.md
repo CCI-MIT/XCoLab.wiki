@@ -19,14 +19,14 @@
 
 1. Download Liferay 6.2 bundled with Tomcat (Community Edition) from http://www.liferay.com/downloads/liferay-portal/available-releases
 
-2. Unzip downloaded bundle, let's call target folder XCOLAB_BUNDLES_DIR
+2. Unzip downloaded bundle, let's call the target folder `XCOLAB_BUNDLES_DIR`
 
-3. Clone XCoLab GitHub repository: git://github.com/jintrone/XCoLab.git - this is read only version, in order to be able to write to the repository, go to https://github.com/jintrone/XCoLab and choose proper type of url. Lets call directory to which repository was downloaded - XCOLAB_SRC.
+3. Clone XCoLab GitHub repository: `git://github.com/jintrone/XCoLab.git` - this is a read-only version, in order to be able to write to the repository, go to https://github.com/jintrone/XCoLab and choose proper type of url. Lets call the directory to which the repository was downloaded `XCOLAB_SRC`.
 
-4. Copy file XCOLAB_SRC/conf/deploy.properties to ${HOME_DIR}/.xcolab.deploy.properties , edit that file and set "liferay.auto.deploy.dir" to XCOLAB_BUNDLES_DIR/deploy
+4. Copy file `XCOLAB_SRC/conf/deploy.properties` to `${HOME_DIR}/.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy`
 
 
-5. Now it's needed to put all "parent" artifacts in local maven repository, execute "mvn install -N" in following dirs
+5. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
     XCOLAB_SRC
     XCOLAB_SRC/taglibs
     XCOLAB_SRC/themes
@@ -89,12 +89,13 @@ mvn compile package liferay:deploy
 
 inside <Context></Context> add definition of jdbc/LiferayPool resource, IE: 
 
-      <Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
+    <Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
 
 
 11. Copy `XCOLAB_SRC/conf/portal-ext.properties` to `XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes`
 
 12. 
+
     mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
     copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
 
@@ -112,9 +113,11 @@ inside <Context></Context> add definition of jdbc/LiferayPool resource, IE:
 17. Edit `XCOLAB_BUNDLES_DIR/portal-setup-wizard.properties` and verify the path to liferay.home is correct (`/Users/pdeboer/Documents/liferay/liferay-portal-6.2.0-ce-ga1` on my system)
 
 18. Run the server:
+
     XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.sh
 
 Follow the server logs:
+
     tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
 
 If you get the following exception: "The database contains changes from a previous upgrade attempt that failed.", modify the `Release_` MySQL table and set the `state_` column of all rows to 0.
