@@ -68,8 +68,8 @@ Add the line:
     mvn compile package liferay:deploy 
     ```
 
-if you get an mvn compilation error while invoking the command disable the executio of tests,    
-i.e. mvn compile package liferay:deploy -DskipTests=true
+    if you get an mvn compilation error while invoking the command disable the executio of tests,    
+    i.e. mvn compile package liferay:deploy -DskipTests=true
 
 9. Install theme, layout tmpl and hooks
     ```
@@ -88,41 +88,40 @@ i.e. mvn compile package liferay:deploy -DskipTests=true
     cd XCOLAB_SRC/portlets
     ```
 
-for each PORTLET go to PORTLET directory and execute
-mvn compile package liferay:deploy
+    for each PORTLET go to PORTLET directory and execute
+    mvn compile package liferay:deploy
 
+    (ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deplyALL.sh`)
 
-(ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deplyALL.sh`)
-
-```
-for D in *; do
-  if [ -d "${D}" ]; then
-      cd $D
-	pwd
-	mvn compile package liferay:deploy
-	cd ..
-  fi
-done
-```
+    ```
+    for D in *; do
+      if [ -d "${D}" ]; then
+          cd $D
+    	pwd
+    	mvn compile package liferay:deploy
+    	cd ..
+      fi
+    done
+    ```
 
 
 10. Edit file `XCOLAB_BUNDLES_DIR/tomcat-xxx/conf/context.xml`
 
-inside <Context></Context> add definition of jdbc/LiferayPool resource, IE: 
+    inside <Context></Context> add definition of jdbc/LiferayPool resource, IE: 
 
-```
-<Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
-```
+    ```
+    <Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
+    ```
 
 
 11. Copy `XCOLAB_SRC/conf/portal-ext.properties` to `XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes`
 
 12. 
 
-```
-mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
-copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
-```
+    ```
+    mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
+    copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
+    ```
 
 13. Import database dump. set up db user & password (if you used the supplied <context/> it is liferay:liferay). 
 
@@ -130,10 +129,10 @@ copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT
 
 15. Unzip simulation client lib into `XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext`
 
-```
-cd XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext
-unzip XCOLAB_SRC/other/simulation-client.zip 
-```
+    ```
+    cd XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext
+    unzip XCOLAB_SRC/other/simulation-client.zip 
+    ```
 
 16. Download `document_library.zip` and unpack it in `XCOLAB_BUNDLES_DIR/data`
 
@@ -141,15 +140,15 @@ unzip XCOLAB_SRC/other/simulation-client.zip
 
 18. Run the server:
 
-```
-XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.sh
-```
+    ```
+    XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.sh
+    ```
 
 Follow the server logs:
 
-```
-tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
-```
+    ```
+    tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
+    ```
 
-If you get the following exception: "The database contains changes from a previous upgrade attempt that failed.", modify the `Release_` MySQL table and set the `state_` column of all rows to 0.
-If you get an error that another version of Liferay is to be deployed, in the `Release_` Table change the column `buildNumber` of the row with `releaseid` = 1 according to your version of Liferay (e.g. 6201 for Liferay 6.2.1)
+    If you get the following exception: "The database contains changes from a previous upgrade attempt that failed.", modify the `Release_` MySQL table and set the `state_` column of all rows to 0.
+    If you get an error that another version of Liferay is to be deployed, in the `Release_` Table change the column `buildNumber` of the row with `releaseid` = 1 according to your version of Liferay (e.g. 6201 for Liferay 6.2.1)
