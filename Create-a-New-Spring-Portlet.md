@@ -141,8 +141,7 @@ public class StaffMembersController {
     - Finally, hit next until the module is defined. If you exit the settings window, it asks you to reload the project.
     - After the reload, there should be no errors popping up in your Controller class anymore. 
 
-5. To try out our basic Hello World portlet, go to your local installation of XCoLab and login with an administrator account (if you did not set up an admin account yet, read "How to Change a User's Role"). Then, create a new test page and add our new portlet to that test page.
-    The steps how to do that are shown in the following video: https://www.dropbox.com/s/iq4r1kref2fh3fs/createpageaddportlet.mov
+5. To try out our basic Hello World portlet, go to your local installation of XCoLab and login with an administrator account (if you did not set up an admin account yet, read [How to Change a User's Role] (https://github.com/CCI-MIT/XCoLab/wiki/Change-a-User's-Role)). Then, create a new test page and add our new portlet to that test page.
+    The steps how to do that are shown in this [explanation video](https://www.dropbox.com/s/iq4r1kref2fh3fs/createpageaddportlet.mov).
 
     If everything is correct, it should display Hello World. If not, check your server logs for exceptions and check the configuration files for eventual mistakes. 
-
