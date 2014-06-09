@@ -68,8 +68,8 @@
     mvn compile package liferay:deploy 
     ```
 
-    if you get an mvn compilation error while invoking the command disable the executio of tests,    
-    i.e. mvn compile package liferay:deploy -DskipTests=true
+    if you get an mvn compilation error while invoking the command disable the execution of tests,    
+    i.e. `mvn compile package liferay:deploy -DskipTests=true`
 
 9. Install theme, layout tmpl and hooks
     ```
