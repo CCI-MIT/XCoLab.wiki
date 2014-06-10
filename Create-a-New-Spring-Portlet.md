@@ -55,7 +55,7 @@ For relations, add a finder tag (such as UserId in the above example).
 Now, the service can be built using the following command:
 
 ```
-cd services/plansProposalsFacade/plansProposalsFacade-portlet
+cd $XCOLAB_HOME/services/plansProposalsFacade/plansProposalsFacade-portlet
 mvn liferay:build-service
 ```
 
@@ -67,13 +67,13 @@ You can add hints to your new models if desired.
 Reinstall the plansProposalFacade-service now:
 
 ```
-cd XCOLAB_SRC/services/plansProposalsFacade
+cd $XCOLAB_HOME/services/plansProposalsFacade
 mvn install -N
 
-cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet-service
+cd $XCOLAB_HOME/services/plansProposalsFacade/plansProposalsFacade-portlet-service
 mvn compile package install
 
-cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
+cd $XCOLAB_HOME/services/plansProposalsFacade/plansProposalsFacade-portlet
 mvn compile package liferay:deploy -DskipTests=true
 ```
 
@@ -133,7 +133,7 @@ public class StaffMembersController {
 3. Let's install our portlet:
 
     ```
-    cd portlets/staffmembers-portlet
+    cd $XCOLAB_HOME/portlets/staffmembers-portlet
     mvn compile package liferay:deploy
     ```
 
