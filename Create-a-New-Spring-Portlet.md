@@ -67,11 +67,14 @@ You can add hints to your new models if desired.
 Reinstall the plansProposalFacade-service now:
 
 ```
+cd XCOLAB_SRC/services/plansProposalsFacade
+mvn install -N
+
 cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet-service
 mvn compile package install
 
 cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
-mvn compile package liferay:deploy 
+mvn compile package liferay:deploy -DskipTests=true
 ```
 
 Although the model has been created in our project, the table still does not exist in the database. For this purpose, go to the `tables.sql` file and
