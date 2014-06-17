@@ -2,7 +2,7 @@
 
 The service builder is not compatible with asterisk (\*) import statements which IntelliJ inserts automatically.
 Go through your service classes and remove any occurrence of `import bla.foo.*`
-
+Use the following search query in IntelliJ (check regular expression) to find all problematic occurrences in the services layer: `import.*\W;`
 
 
 **I changed something in the database, but Liferay does not pick it up (only after server restart).**
