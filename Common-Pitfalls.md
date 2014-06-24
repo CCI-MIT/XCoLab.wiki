@@ -8,3 +8,7 @@ Use the following search query in IntelliJ (check regular expression) to find al
 **I changed something in the database, but Liferay does not pick it up (only after server restart).**
 
 Login as admin, go to Control Panel -> Server Administration and execute `Clear database cache`.
+
+**I created a bean which is supposed to be used in a form, e.g. the `ProposalAdvancingBean`. However when I save the form, the only message is `Internal server error. Contact the administrator` (and nothing in the logs).
+
+The bean does not have an empty default constructor (e.g. `public ProposalAdvancingBean()`). Add it then it should work. 
