@@ -13,6 +13,6 @@ Login as admin, go to Control Panel -> Server Administration and execute `Clear 
 
 The bean does not have an empty default constructor (e.g. `public ProposalAdvancingBean()`). Add it then it should work. 
 
-**A user has problems when logging in - he is stuck in a redirect loop **
+**A user has problems when logging in - he is stuck in a redirect loop**
 
 The “request password reset” on the Control Panel doesn’t work - if it is activated, it leads to a redirect loop.
