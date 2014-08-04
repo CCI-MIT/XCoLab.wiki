@@ -12,3 +12,7 @@ Login as admin, go to Control Panel -> Server Administration and execute `Clear 
 **I created a bean which is supposed to be used in a form, e.g. the `ProposalAdvancingBean`. However when I save the form, the only message is `Internal server error. Contact the administrator` (and nothing in the logs).**
 
 The bean does not have an empty default constructor (e.g. `public ProposalAdvancingBean()`). Add it then it should work. 
+
+**A user has problems when logging in - he is stuck in a redirect loop **
+
+The “request password reset” on the Control Panel doesn’t work - if it is activated, it leads to a redirect loop.
