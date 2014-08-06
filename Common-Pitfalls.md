@@ -16,3 +16,7 @@ The bean does not have an empty default constructor (e.g. `public ProposalAdvanc
 **A user has problems when logging in - he is stuck in a redirect loop**
 
 The “request password reset” on the Control Panel doesn’t work - if it is activated, it leads to a redirect loop.
+
+**The instance does not show any activity or users**
+
+Log into the Admin Control Panel and reload the indices under `Site Administration`.
