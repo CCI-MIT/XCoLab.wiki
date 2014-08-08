@@ -5,13 +5,13 @@
 2. Determine the Java home directory path (under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure).
  Update your profile file to export your Java home directory env variable:
 
-    ```
+    ```sh
     nano ~/.profile
     ```
 
     Add the line:
 
-    ```
+    ```sh
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
     ```
 
@@ -45,7 +45,7 @@
 
 6. Install plansProposalsFacade-service
 
-    ```
+    ```sh
     cd XCOLAB_SRC/services/plansProposalsFacade
     mvn install -N
     
@@ -54,7 +54,7 @@
     ```
 
 7. install common taglibs/libraries
-    ```
+    ```sh
     cd XCOLAB_SRC/taglibs/colabIceFacelets
     mvn compile package install
 
@@ -63,7 +63,7 @@
     ```
 
 8. Install plansProposalFacade-portlet
-    ```
+    ```sh
     cd XCOLAB_SRC/services/plansProposalsFacade/plansProposalsFacade-portlet
     mvn compile package liferay:deploy 
     ```
@@ -72,7 +72,7 @@
     i.e. `mvn compile package liferay:deploy -DskipTests=true`
 
 9. Install theme, layout tmpl and hooks
-    ```
+    ```sh
     cd XCOLAB_SRC/themes/climatecolab-theme
     mvn compile package liferay:deploy
 
@@ -84,7 +84,7 @@
     ```
 
 10. Install all portlets
-    ```
+    ```sh
     cd XCOLAB_SRC/portlets
     ```
 
@@ -93,7 +93,7 @@
 
     (ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deployALL.sh`)
 
-    ```
+    ```sh
     for D in *; do
       if [ -d "${D}" ]; then
           cd $D
@@ -109,7 +109,7 @@
 
     inside <Context></Context> add definition of jdbc/LiferayPool resource, IE: 
 
-    ```
+    ```xml
     <Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
     ```
 
@@ -118,7 +118,7 @@
 
 12. Copy images
 
-    ```
+    ```sh
     mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
     copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
     ```
@@ -129,7 +129,7 @@
 
 15. Unzip simulation client lib into `XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext`
 
-    ```
+    ```sh
     cd XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext
     unzip XCOLAB_SRC/other/simulation-client.zip 
     ```
@@ -140,13 +140,13 @@
 
 18. Run the server:
 
-    ```
+    ```sh
     XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.sh
     ```
 
 19. Follow the server logs:
 
-    ```
+    ```sh
     tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
     ```
 
