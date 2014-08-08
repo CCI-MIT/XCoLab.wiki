@@ -10,7 +10,7 @@ Besides the standard inputs such as sliders or textboxes `xcolab.modeling.inputs
 
 Statemachine definition example:
 
-```json
+```javascript
 {
     screens : [
         {
