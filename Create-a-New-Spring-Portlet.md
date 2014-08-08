@@ -54,7 +54,7 @@ For relations, add a finder tag (such as UserId in the above example).
 
 Now, the service can be built using the following command:
 
-```xml
+```sh
 cd $XCOLAB_HOME/services/plansProposalsFacade/plansProposalsFacade-portlet
 mvn liferay:build-service
 ```
