@@ -56,6 +56,6 @@ Statemachine definition example:
 
 Plotting is done using [jqplot](http://www.jqplot.com/).
 
-Besides the JS code, the modelling frontend only uses a couple of `.jsp` pages to reference the js and call the appropriate functions.
+Besides the JS code, the modelling frontend only uses a couple of `.jsp` pages to reference the js and call the appropriate functions. These files can be found in `proposals-portlet/src/main/webapp/WEB-INF/tags/modeling`
 
 # Backend
