@@ -59,3 +59,5 @@ Plotting is done using [jqplot](http://www.jqplot.com/).
 Besides the JS code, the modelling frontend only uses a couple of `.jsp` pages to reference the js and call the appropriate functions. These files can be found in `proposals-portlet/src/main/webapp/WEB-INF/tags/modeling`
 
 # Backend
+
+The backend logic for models and simulations is handled in the models-portlet. Please review [this](/CCI-MIT/XCoLab/wiki/models-portlet-Documentation) documentation for more details.
