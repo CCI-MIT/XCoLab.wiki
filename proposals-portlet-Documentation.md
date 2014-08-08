@@ -4,7 +4,7 @@ Note: This documentation currently only deals with the modelling part of the pro
 
 proposals-portlet mainly relies on javascript code to edit and view simulations. This code can be found in `proposals-portlet/src/main/webapp/js/modeling` and consists of the `core` as well as a number of input and output renderers.
 
-A renderer is a class that extends the base renderer and adds rendering functionality for two modes (view and edit) for a specific input or output. For example `xcolab.modeling.inputRenderer.individualSlider.js` contains the logic of creating a slider (in edit mode) or the corresponding texts (in view mode).
+A renderer is a class that extends the base renderer and adds rendering functionality for two modes (view and edit) for a specific input or output. For example `xcolab.modeling.inputRenderer.individualSlider.js` contains the logic of creating a slider (`renderEdit`) or the corresponding texts (`renderView`).
 
 Besides the standard inputs such as sliders or textboxes `xcolab.modeling.inputsRenderer.customInputs.js` is capable of rendering a wizard for EMF models based on a state machine and JSON defined in modelsadmin-portlet. 
 
