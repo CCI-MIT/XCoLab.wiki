@@ -91,7 +91,7 @@
     for each PORTLET go to PORTLET directory and execute
     mvn compile package liferay:deploy
 
-    (ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deplyALL.sh`)
+    (ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deployALL.sh`)
 
     ```
     for D in *; do
