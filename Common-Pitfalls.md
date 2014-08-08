@@ -1,3 +1,4 @@
+This site reflects common pitfalls and solutions. For other common pitfalls please refer to the [ROMA Common Pitfalls](/CCI-MIT/ROMA/wiki/Common-Pitfalls) site.
 ***
 **The Service Builder cannot create the service classes, mysterious "symbol not found" errors occur.**
 
