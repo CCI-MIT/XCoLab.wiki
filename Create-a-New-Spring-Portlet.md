@@ -9,14 +9,14 @@ First, define the models you require in your portlet in the database service lay
 You define models by describing them in a services XML file, which is then used by a Service Builder to generate all necessary files, such as Java model and service classes.
 In our case, this is done in the file `services/plansProposalFacade/plansProposalFacade-portlet/src/main/webapp/WEB-INF/service.xml`. Add a line for the new portlet there:
 
-```
+```xml
 <service-builder-import file="services/service-staffmembers.xml" />
 ```
 
 Then, create the `service-staffmembers.xml` file by copying the file from another portlet and adjusting the entity definitions according to your needs. For the staffmembers portlet, it looks like this:
 
 
-```
+```xml
 <?xml version="1.0"?>
 <!--
   ~ Copyright (c) 2013. M.I.T. All Rights Reserved
@@ -54,7 +54,7 @@ For relations, add a finder tag (such as UserId in the above example).
 
 Now, the service can be built using the following command:
 
-```
+```xml
 cd $XCOLAB_HOME/services/plansProposalsFacade/plansProposalsFacade-portlet
 mvn liferay:build-service
 ```
@@ -66,7 +66,7 @@ You can add hints to your new models if desired.
 
 Reinstall the plansProposalFacade-service now:
 
-```
+```sh
 cd $XCOLAB_HOME/services/plansProposalsFacade
 mvn install -N
 
@@ -92,7 +92,7 @@ In this example, I copy the `feeds-portlet` directory and call it `staffmembers-
 2. Remove all Java classes and jsp files and create a minimal example:
     Start with one controller with one method, which for the moment just renders a view:
 
-    ```
+    ```java
     @Controller
 @RequestMapping("view")
 public class StaffMembersController {
@@ -108,7 +108,7 @@ public class StaffMembersController {
 
     The string returned by the `showStaffMembers` method tells which view should be rendered. We create a file `staffmembers.jsp` in `WEB-INF/views/`:
 
-    ```
+    ```xml
     <jsp:root xmlns:c="http://java.sun.com/jsp/jstl/core"
         xmlns:jsp="http://java.sun.com/JSP/Page"
         xmlns:fn="http://java.sun.com/jsp/jstl/functions"
@@ -132,7 +132,7 @@ public class StaffMembersController {
 
 3. Let's install our portlet:
 
-    ```
+    ```sh
     cd $XCOLAB_HOME/portlets/staffmembers-portlet
     mvn compile package liferay:deploy
     ```
