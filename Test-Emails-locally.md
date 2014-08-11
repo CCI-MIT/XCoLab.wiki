@@ -1,4 +1,4 @@
-1.) Download the current version of FakeSMTP from [here](http://nilhcem.github.io/FakeSMTP/).
+1.) Download the current version of [FakeSMTP](http://nilhcem.github.io/FakeSMTP/).
 
 2.) Execute either by double clicking the jar or from the command line using `java -jar fakeSMTP.jar`
 
