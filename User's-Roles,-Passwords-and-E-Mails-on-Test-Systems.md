@@ -1,3 +1,7 @@
+Please review [Test Emails locally](/CCI-MIT/XCoLab/wiki/Test-Emails-locally) to see how to test emails locally.
+
+***
+
 # How to Change a User's Role in the DB #
 
 1. First, lookup the user's id in the `User_` table:
@@ -25,6 +29,7 @@ UPDATE User_ SET password_ = 'AAAAoAAB9AAcxVdARWqrmTE/qqDGXo+QYoBCKRH0dFC4atg4';
 ```
 
 # Change e-mail addresses for testing emails #
+This is an alternative to: [Test Emails locally](/CCI-MIT/XCoLab/wiki/Test-Emails-locally)
 
 It might also be useful to set the email addresses to your address to avoid sending mails to actual users:
 
