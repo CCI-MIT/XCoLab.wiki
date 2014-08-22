@@ -29,4 +29,7 @@ And log with the appropriate level:
 ```java
 _log.fatal("WARN level log");
 ```
+
+If log4j-logging is not working properly, add `-Dlog4j.ignoreTCL=true` to `JAVA_OPTS`.
+
 Additional information is available at [here](http://www.liferay.com/community/wiki/-/wiki/Main/How+to+configure+the+logs+in+Liferay/).
