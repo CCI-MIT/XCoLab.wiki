@@ -21,7 +21,7 @@ This file can be used to restrict log messages to specified levels on a package 
 </log4j:configuration>
 ```
 
-Please note, that as of LR 6.2 you can only define additional log levels in this file. To override log levels defined in `portal-imp/META-INF/portal-log4j.xml` copy this file to `tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/META-INF/portal-log4j.xml` and change the desired log levels.
+Please note, that as of LR 6.2 you can only define additional log levels in this file. Overriding existing entries seems to be impossible.
 
 To use logging in your source code, get an instance of the logger for your class:
 ```java
