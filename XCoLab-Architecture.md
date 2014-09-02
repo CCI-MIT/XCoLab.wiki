@@ -22,3 +22,7 @@ All advanced features of the XCoLab platform, such as the contests with its diff
 
 The template and CSS files which define the design and look of the web platform are found in `themes/climatecolab-theme`.
 
+
+## Get Started
+
+Now it's time to improve the XCoLab! To get started with developing, follow the [Development Environment Setup](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup).
