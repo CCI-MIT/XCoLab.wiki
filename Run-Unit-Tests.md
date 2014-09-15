@@ -8,7 +8,7 @@ They can be a little bit tricky to run: Here is a little How-To:
     `-ea -da:org.apache.lucene.analysis.Analyzer -Xms1024m -Xmx2048m -XX:PermSize=512m -XX:MaxPermSize=1024m`
     (The -da part disables assertions for the lucene Analyzer. Without it, the run fails because of different required lucene Analyzer versions, see https://code.google.com/p/googleappengine/issues/detail?id=8451).
 4. Set `Use classpath of module` to the `plansProposalsFacade-portlet` module.
-    The run configuration should now look like this: ![Run Config](http://i.imgur.com/82HWLmf.png)
+    The run configuration should now look like this: ![Run Config](http://i.imgur.com/z5chA5g.png)
 
 5. Now, we need to change the class path of the module in scope test, so that every class is resolved correctly during the run. Open a terminal at `services/plansProposalsFacade/plansProposalsFacade-portlet`.
 6. Create a new directory called `dependencies`.
