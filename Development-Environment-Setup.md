@@ -25,7 +25,7 @@
 
 2. Unzip downloaded bundle, let's call the target folder `XCOLAB_BUNDLES_DIR`
 
-3. Clone XCoLab GitHub repository: `git://github.com/jintrone/XCoLab.git` - this is a read-only version, in order to be able to write to the repository, go to https://github.com/jintrone/XCoLab and choose proper type of url. Lets call the directory to which the repository was downloaded `XCOLAB_SRC`.
+3. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Lets call the directory to which the repository was downloaded `XCOLAB_SRC`.
 
 4. Copy file `XCOLAB_SRC/conf/deploy.properties` to `${HOME_DIR}/.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy`
 
