@@ -27,7 +27,7 @@
 
 3. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Lets call the directory to which the repository was downloaded `XCOLAB_SRC`.
 
-3.1 get ROMA from https://github.com/CCI-MIT/ROMA and run 'mvn clean compile install' in it's home directory
+3.1 get ROMA from https://github.com/CCI-MIT/ROMA and run `mvn clean compile install` in it's home directory
 
 4. Copy file `XCOLAB_SRC/conf/deploy.properties` to `${HOME_DIR}/.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy`
 
