@@ -9,8 +9,8 @@ sudo vi /etc/httpd/conf.d/virtualhosts.conf
 Comment these two lines
 ```
 # -- 1. Normal Operation: uncomment the following two lines 2. Maintenance mode: comment these two lines
-ProxyPassMatch / ajp://localhost:18010
-ProxyPassReverse / ajp://localhost:18010
+#ProxyPassMatch / ajp://localhost:18010
+#ProxyPassReverse / ajp://localhost:18010
 ```
 
 Restart httpd
@@ -47,4 +47,43 @@ Deploy portlets
 ```sh
 cd ~/XCoLab/portlets/
 ./deployALL.sh 
+```
+
+Shutdown the tomcat instance
+
+```sh
+~/bundles2/tomcat-7.0.42/bin/shutdown.sh
+```
+
+Wait until the shutdown is completed and restart the instance
+
+```sh
+~/bundles2/tomcat-7.0.42/bin/startup.sh
+```
+
+After the startup, check if the site is rendered correctly: climatecolab.org:18081
+
+3.) Reenable public access
+
+```sh
+sudo vi /etc/httpd/conf.d/virtualhosts.conf
+```
+
+Comment these two lines
+```
+# -- 1. Normal Operation: uncomment the following two lines 2. Maintenance mode: comment these two lines
+ProxyPassMatch / ajp://localhost:18010
+ProxyPassReverse / ajp://localhost:18010
+```
+
+Restart httpd
+
+```sh
+sudo /etc/init.d/httpd restart
+```
+
+Send emails to people who have subscribed for updates
+
+```sh
+php ~/scripts/sendEmails.php
 ```
