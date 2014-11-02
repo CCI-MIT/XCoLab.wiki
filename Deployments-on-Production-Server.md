@@ -18,3 +18,33 @@ Restart httpd
 ```sh
 sudo /etc/init.d/httpd restart
 ```
+
+At this time, the site should display the maintenance page.
+
+2.) Deployment
+
+Pull changes from git
+
+```sh
+cd ~/XColab
+git pull origin master
+```
+
+Deploy facade
+
+```sh
+./installAndDeployService.sh
+```
+
+Watch the logs using `tail -f` and wait, until the facade is deployed correctly:
+
+```
+Reloading Context with name [/loginregister-portlet] is completed
+```
+
+Deploy portlets
+
+```sh
+cd ~/XCoLab/portlets/
+./deployALL.sh 
+```
