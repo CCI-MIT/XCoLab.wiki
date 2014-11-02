@@ -11,4 +11,10 @@ Comment these two lines
 # -- 1. Normal Operation: uncomment the following two lines 2. Maintenance mode: comment these two lines
 ProxyPassMatch / ajp://localhost:18010
 ProxyPassReverse / ajp://localhost:18010
-´´´
+```
+
+Restart httpd
+
+```sh
+sudo /etc/init.d/httpd restart
+```
