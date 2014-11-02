@@ -1,0 +1,12 @@
+We have a logic in place that will display a maintenance page while we are doing deployments. This page let's users subscribe to a mailing list that will send emails, once the site is back online. This page will guide you through the steps necessary to perform a full deployment of production that includes all portlets and the facade.
+
+1.) Activate maintenance mode
+    ```sh
+    sudo vi /etc/httpd/conf.d/virtualhosts.conf
+    ```
+    Comment these two lines
+    ```
+      # -- 1. Normal Operation: uncomment the following two lines 2. Maintenance mode: comment these two lines
+  ProxyPassMatch / ajp://localhost:18010
+  ProxyPassReverse / ajp://localhost:18010
+    ´´´
