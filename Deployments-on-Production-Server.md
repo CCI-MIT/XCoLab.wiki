@@ -21,7 +21,18 @@ sudo /etc/init.d/httpd restart
 
 At this time, the site should display the maintenance page.
 
-2.) Deployment
+2.) DB Backup
+
+Perform a database backup
+
+```sh
+cd ~/db
+mkdir 2014.XX.XX
+cd 2014.XX.XX
+
+```
+
+3.) Deployment
 
 Pull changes from git
 
@@ -63,7 +74,7 @@ Wait until the shutdown is completed and restart the instance
 
 After the startup, check if the site is rendered correctly: climatecolab.org:18081
 
-3.) Reenable public access
+4.) Reenable public access
 
 ```sh
 sudo vi /etc/httpd/conf.d/virtualhosts.conf
