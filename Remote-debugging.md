@@ -34,4 +34,4 @@ And that is it. Click on Ok to save your changes, then start the debugging sessi
 
 If all the configuration is set up correctly, you should see a notice that the IDE has successfully connected to the target VM in the Debug tab in the bottom console.
 
-Please, notice that you should be able to configure also other IDEs such as Eclipse, NetBeans, JDeveloper, etc. for remote debugging with Tomcat.
+Please, note that you should be able to configure also other IDEs such as Eclipse, NetBeans, JDeveloper, etc. for remote debugging with Tomcat.
