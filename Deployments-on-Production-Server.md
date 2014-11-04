@@ -72,7 +72,7 @@ Wait until the shutdown is completed and restart the instance
 ~/bundles2/tomcat-7.0.42/bin/startup.sh
 ```
 
-After the startup, check if the site is rendered correctly: climatecolab.org:18081
+After the startup, check if the site is rendered correctly: ```climatecolab.org:18081```
 
 4.) Reenable public access
 
