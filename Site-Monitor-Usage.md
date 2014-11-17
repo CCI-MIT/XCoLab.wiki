@@ -104,5 +104,7 @@ There is a script in `scripts/` which starts the site monitor and echoes the out
 
 You can compile the monitor after you changed the source code or the configuration in the following way:
 
-`mvn compile package`
-`mvn dependency:copy-dependencies`
+````
+mvn compile package
+mvn dependency:copy-dependencies
+```
