@@ -32,3 +32,16 @@ The “request password reset” on the Control Panel doesn’t work - if it is 
 Log into the Admin Control Panel and reload the indices under `Site Administration`.
 
 ***
+
+** Deploying a portlet is stuck e.g  portlet installation will begin in a few seconds.. or Loading while loading the service.properties file**
+(Taken from http://arcticfoxontheweb.blogspot.com/2010/10/my-portlets-wont-register-in-liferay.html)
+
+1) Browse to [Tomcat Home Folder]/conf/Catalina/localhost/
+See an xml file in there named after the portlet you're trying to deploy? Delete. 
+2) Browse to [Tomcat Home Folder]/temp/
+Any folders in there? Delete.
+3) Browse to[Tomcat Home Folder]/webapps/
+Any folders in there corresponding to any of the portlets you've been having trouble with? Delete.
+4) Redeploy portlet and restart tomcat.
+
+***
