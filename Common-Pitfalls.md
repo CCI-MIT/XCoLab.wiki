@@ -49,6 +49,10 @@ Any folders in there corresponding to any of the portlets you've been having tro
 
 **Deploying is stuck when deploying the service layer portlet (plansProposalsFacade-portlet)**
 
-Go to XCOLAB_SRC/scripts and run: rebuild-service-layer.sh or rebuild-service-layer.bat (Win)
+1. Stop Tomcat
+2. Remove plansProposalsFacade-portlet from [Tomcat Home Folder]/webapps/
+3. Remove from [Tomcat Home Folder]/temp/
+4. Go to XCOLAB_SRC/scripts and run: rebuild-service-layer.sh or rebuild-service-layer.bat (Win)
+5. Restart Tomcat
 
 ***
