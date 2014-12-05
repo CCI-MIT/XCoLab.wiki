@@ -34,6 +34,7 @@ Log into the Admin Control Panel and reload the indices under `Site Administrati
 ***
 
 **Deploying a portlet is stuck e.g  portlet installation will begin in a few seconds.. or Loading while loading the service.properties file**
+
 (Taken from http://arcticfoxontheweb.blogspot.com/2010/10/my-portlets-wont-register-in-liferay.html)
 
 1) Browse to [Tomcat Home Folder]/conf/Catalina/localhost/
