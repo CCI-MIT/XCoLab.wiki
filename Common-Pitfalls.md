@@ -46,3 +46,9 @@ Any folders in there corresponding to any of the portlets you've been having tro
 4. Redeploy portlet and restart tomcat.
 
 ***
+
+**Deploying is stuck when deploying the service layer portlet (plansProposalsFacade-portlet)**
+
+go to XCOLAB_SRC/scripts and run: rebuild-service-layer.sh or rebuild-service-layer.bat (Win)
+
+***
