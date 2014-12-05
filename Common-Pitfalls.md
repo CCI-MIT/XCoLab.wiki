@@ -37,15 +37,12 @@ Log into the Admin Control Panel and reload the indices under `Site Administrati
 
 (Taken from http://arcticfoxontheweb.blogspot.com/2010/10/my-portlets-wont-register-in-liferay.html)
 
-1. Browse to [Tomcat Home Folder]/conf/Catalina/localhost/
+1. Browse to [Tomcat Home Folder]/conf/Catalina/localhost/<br/>
 See an xml file in there named after the portlet you're trying to deploy? Delete. 
-
-2. Browse to [Tomcat Home Folder]/temp/
+2. Browse to [Tomcat Home Folder]/temp/<br/>
 Any folders in there? Delete.
-3. Browse to[Tomcat Home Folder]/webapps/
+3. Browse to[Tomcat Home Folder]/webapps/<br/>
 Any folders in there corresponding to any of the portlets you've been having trouble with? Delete.
-
 4. Redeploy portlet and restart tomcat.
 
 ***
-
