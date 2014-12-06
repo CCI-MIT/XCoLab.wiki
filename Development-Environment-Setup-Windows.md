@@ -3,9 +3,9 @@
 1. Install Java JDK 7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 * Determine the Java home directory path (under Windows it is usually similar to `C:\Program Files\Java\jdk1.7.0_67`).
-* Add variable JAVA_HOME in the user variables with the value C:\Program Files\Java\jdk1.7.0_67.
-* Add %JAVA_HOME%\bin to your Path environment variable.
-* Open a new command prompt (Winkey + R then type cmd) and run java -version to verify that it is correctly installed.
+* Add variable 'JAVA_HOME' in the user variables with the value 'C:\Program Files\Java\jdk1.7.0_67'.
+* Add '%JAVA_HOME%\bin' to your 'Path' environment variable.
+* Open a new command prompt (Winkey + R then type cmd) and run 'java -version' to verify that it is correctly installed.
 
 2. Install maven from http://maven.apache.org/download.cgi
 
