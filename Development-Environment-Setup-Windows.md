@@ -107,7 +107,6 @@ FLUSH PRIVILEGES;
 
 > You can find a .bat file for that under XCOLAB_SRC/script/DeployAllPortlets.bat
 
-    ```
     cd %XCOLAB_SRC%\portlets
     for /D %%I in (*) DO (
 	if exist %%I\nul ( 
@@ -122,7 +121,6 @@ FLUSH PRIVILEGES;
 	    cd ..
 	)
     )
-    ```
 
 ## Configure Liferay and Tomcat ##
 
