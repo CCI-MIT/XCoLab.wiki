@@ -41,14 +41,15 @@ Log into the Admin Control Panel and reload the indices under `Site Administrati
 See an xml file in there named after the portlet you're trying to deploy? Delete. 
 2. Browse to [Tomcat Home Folder]/temp/<br/>
 Any folders in there? Delete.
-3. Browse to[Tomcat Home Folder]/webapps/<br/>
+3. Browse to [Tomcat Home Folder]/webapps/<br/>
 Any folders in there corresponding to any of the portlets you've been having trouble with? Delete.
 4. Redeploy portlet and restart tomcat.
 
 ***
 
 **Deploying is stuck when deploying the service layer portlet (plansProposalsFacade-portlet)**
-
+When your tomcat startup process is not proceeding at the following line:
+Loading file:[Tomcat Home Folder]/webapps/plansProposalsFacade-portlet/WEB-INF/classes/service.properties your service Layer is kind of messed up and/or there is a mismatch between layer and database. In this case rebuild and redeploy the service layer. The following steps are necessary: <br/> 
 1. Stop Tomcat
 2. Remove plansProposalsFacade-portlet from [Tomcat Home Folder]/webapps/
 3. Remove from [Tomcat Home Folder]/temp/
