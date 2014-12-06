@@ -3,7 +3,7 @@
 1. Install Java JDK 7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
 * Determine the Java home directory path (under Windows it is usually similar to `C:\Program Files\Java\jdk1.7.0_67`).
-* Add variable 'JAVA_HOME' to the environment variables with the value `C:\Program Files\Java\jdk1.7.0_67`.
+* Add variable `JAVA_HOME` to the environment variables with the value `C:\Program Files\Java\jdk1.7.0_67`.
 * Update/create Path environment variable: prepend the value `%JAVA_HOME%\bin` to make Java available in the command line.
 * Open a new command prompt (Winkey + R then type cmd) and run `java -version` to verify that it is correctly installed.
 
