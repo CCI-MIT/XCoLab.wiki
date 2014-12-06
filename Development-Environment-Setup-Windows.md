@@ -29,11 +29,11 @@ FLUSH PRIVILEGES;
 ## Bundles and Source ##
 1. Download Liferay 6.2 bundled with Tomcat (Community Edition) from http://www.liferay.com/downloads/liferay-portal/available-releases
 
-1.1. Unzip downloaded bundle, let's call the target folder `XCOLAB_BUNDLES_DIR` (assuming `E:\dev\XCOLAB\XCOLAB_BUNDLES_DIR`)
+1.1 Unzip downloaded bundle, let's call the target folder `XCOLAB_BUNDLES_DIR` (assuming `E:\dev\XCOLAB\XCOLAB_BUNDLES_DIR`)
 
 2. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Let's call the directory to which the repository was downloaded `XCOLAB_SRC` ( assuming `E:\dev\XCOLAB\XCOLAB_SRC` )
 
-3 Add environment variables. **Use / instead of \ for your paths!**
+3. Add environment variables. **Use / instead of \ for your paths!**
 3.1 Add `XCOLAB_SRC` to the environment variables with the value: `E:/dev/XCOLAB/XCOLAB_SRC`.  <br/>
 3.2 Add `XCOLAB_BUNDLES_DIR` to the environment variables with the value: `E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR`.
 3.3 Go to `XCOLAB_BUNDLES_DIR`, check tomcat version (assuming 7.0.42) and add `TOMCAT_VERSION` to the environment variables with the value: `7.0.42`.
@@ -41,7 +41,8 @@ FLUSH PRIVILEGES;
 
 # Setup for Development #
 ## Install and Deploy Services/Portlets ##
-> You can find a .bat file under XCOLAB_SRC/script/Install.bat. This covers the steps from 5. to 10. <
+> You can find a .bat file under XCOLAB_SRC/script/Install.bat. This covers the steps from 5. to 10.
+
 4. Copy file `XCOLAB_SRC/conf/deploy.properties` to `%USERPROFILE%\.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir`=`XCOLAB_BUNDLES_DIR/deploy` 
 
 5. First it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
@@ -102,8 +103,9 @@ FLUSH PRIVILEGES;
     for each PORTLET go to PORTLET directory and execute
     mvn compile package liferay:deploy
 
-> You can find an .bat file under XCOLAB_SRC/script/DeployAllPortlets.bat <
-    ```
+> You can find a .bat file for that under XCOLAB_SRC/script/DeployAllPortlets.bat
+
+    ```sh
 cd %XCOLAB_SRC%\portlets
 for /D %%I in (*) DO (
 	if exist %%I\nul ( 
@@ -165,7 +167,7 @@ for /D %%I in (*) DO (
 Verify that the path to liferay.home is correct (`E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR` if you used the same path)
 
 ## Test ##
-> Check https://github.com/CCI-MIT/XCoLab/wiki/Common-Pitfalls for Common Pitfalls <
+> Check https://github.com/CCI-MIT/XCoLab/wiki/Common-Pitfalls for Common Pitfalls.
 
 18. Run the server:
 
