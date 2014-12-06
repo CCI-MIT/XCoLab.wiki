@@ -36,7 +36,7 @@ FLUSH PRIVILEGES;
 * Add `XCOLAB_SRC` to the environment variables with the value: `E:/dev/XCOLAB/XCOLAB_SRC`.  <br/>
 * Add `XCOLAB_BUNDLES_DIR` to the environment variables with the value: `E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR`.
 * Go to `XCOLAB_BUNDLES_DIR`, check tomcat version (assuming 7.0.42) and add `TOMCAT_VERSION` to the environment variables with the value: `7.0.42`.
-* Add `CATALINA_HOME`to the environment variables with the value: %XCOLAB_BUNDLES_DIR%/tomcat-%TOMCAT_VERSION%/bin
+* Add `CATALINA_HOME`to the environment variables with the value: `%XCOLAB_BUNDLES_DIR%/tomcat-%TOMCAT_VERSION%/bin`
 
 # Setup for Development #
 ## Install and Deploy Services/Portlets ##
@@ -175,6 +175,8 @@ Verify that the path to liferay.home is correct (`E:/dev/XCOLAB/XCOLAB_BUNDLES_D
 
     ```sh
     XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/startup.bat
+    or
+    %CATALINA_HOME%/startup.bat
     ```
 
 19. Follow the server logs in the file XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out.
