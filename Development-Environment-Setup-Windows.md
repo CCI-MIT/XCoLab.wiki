@@ -108,21 +108,22 @@ FLUSH PRIVILEGES;
 > You can find a .bat file for that under XCOLAB_SRC/script/DeployAllPortlets.bat
 
     ```sh
-cd %XCOLAB_SRC%\portlets
-for /D %%I in (*) DO (
+    cd %XCOLAB_SRC%\portlets
+    for /D %%I in (*) DO (
 	if exist %%I\nul ( 
 	    cd %%I
 	    echo %cd%
 	    call mvn compile package liferay:deploy || (
-			echo "Error: Stopping deploying process, check error message above for detailed information ..."
-			echo "Press Key to exit ..."
+			echo Error: Stopping deploying process, check error message ...
+			echo Press Key to exit ...
 			pause > nul
 			exit
 			)
 	    cd ..
 	)
-)
+    )
     ```
+
 ## Configure Liferay and Tomcat ##
 
 10. Edit file `XCOLAB_BUNDLES_DIR/tomcat-xxx/conf/context.xml`
@@ -142,7 +143,7 @@ for /D %%I in (*) DO (
     copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
     ```
 
-13. Import database dump. 
+13. Import database dump. Request it from mailto:pdeboer@mit.edu
      ```sh 
     mysql -u xcolab_stud -pxcolab_stud xcolab < PathToYourDump.sql;
     ```
@@ -166,7 +167,7 @@ for /D %%I in (*) DO (
     admin.email.from.address=no-reply@climatecolab.org
     setup.wizard.enabled=false
     ```
-Verify that the path to liferay.home is correct (`E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR` if you used the same path)
+Verify that the path to liferay.home is correct (`E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR` if you use the given path)
 
 ## Test ##
 > Check https://github.com/CCI-MIT/XCoLab/wiki/Common-Pitfalls for Common Pitfalls.
