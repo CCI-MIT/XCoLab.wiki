@@ -50,10 +50,10 @@ Any folders in there corresponding to any of the portlets you've been having tro
 **Deploying is stuck when deploying the service layer portlet (plansProposalsFacade-portlet)**
 When your tomcat startup process is not proceeding at the following line:
 Loading file:[Tomcat Home Folder]/webapps/plansProposalsFacade-portlet/WEB-INF/classes/service.properties your service Layer is kind of messed up and/or there is a mismatch between layer and database. In this case rebuild and redeploy the service layer. The following steps are necessary: <br/> 
-1. Stop Tomcat
-2. Remove plansProposalsFacade-portlet from [Tomcat Home Folder]/webapps/
-3. Remove from [Tomcat Home Folder]/temp/
-4. Go to XCOLAB_SRC/scripts and run: rebuild-service-layer.sh or rebuild-service-layer.bat (Win)
+1. Stop Tomcat<br/> 
+2. Remove plansProposalsFacade-portlet from [Tomcat Home Folder]/webapps/<br/> 
+3. Remove from [Tomcat Home Folder]/temp/<br/> 
+4. Go to XCOLAB_SRC/scripts and run: rebuild-service-layer.sh or rebuild-service-layer.bat (Win)<br/> 
 5. Restart Tomcat
 
 ***
