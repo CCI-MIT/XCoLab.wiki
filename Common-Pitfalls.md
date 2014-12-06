@@ -43,7 +43,7 @@ See an xml file in there named after the portlet you're trying to deploy? Delete
 Any folders in there? Delete.
 3. Browse to [Tomcat Home Folder]/webapps/<br/>
 Any folders in there corresponding to any of the portlets you've been having trouble with? Delete.
-4. Redeploy portlet and restart tomcat.
+4. Redeploy portlet and restart Tomcat.
 
 ***
 
