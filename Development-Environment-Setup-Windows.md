@@ -17,3 +17,7 @@ Optional: In the same dialog, add the MAVEN_OPTS environment variable in the use
 * Open a new command prompt (Winkey + R then type cmd) and run mvn --version to verify that it is correctly installed.
 
     
+
+set XCOLAB_SRC=E:/dev/XCOLAB/XCOLAB_SRC
+set XCOLAB_BUNDLES_DIR=E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR
+set TOMCAT_VERSION=7.0.42
