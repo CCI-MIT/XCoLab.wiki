@@ -103,7 +103,7 @@ FLUSH PRIVILEGES;
     ```
 
     for each PORTLET go to PORTLET directory and execute
-    mvn compile package liferay:deploy
+    `mvn compile package liferay:deploy`
 
 > You can find a .bat file for that under XCOLAB_SRC/script/DeployAllPortlets.bat
 
