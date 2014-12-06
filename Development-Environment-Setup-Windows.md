@@ -25,6 +25,7 @@ CREATE USER 'liferay'@'localhost' IDENTIFIED BY 'liferay';
 GRANT ALL PRIVILEGES ON * . xcolab TO 'liferay'@'localhost';
 FLUSH PRIVILEGES;
 ```
+> In case you are getting errors talking about date Format. Go to control panel -> region & language -> change to a U.S. type format 
 
 ## Bundles and Source ##
 1. Download Liferay 6.2 bundled with Tomcat (Community Edition) from http://www.liferay.com/downloads/liferay-portal/available-releases
