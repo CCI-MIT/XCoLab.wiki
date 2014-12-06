@@ -107,7 +107,7 @@ FLUSH PRIVILEGES;
 
 > You can find a .bat file for that under XCOLAB_SRC/script/DeployAllPortlets.bat
 
-    ```sh
+    ```
     cd %XCOLAB_SRC%\portlets
     for /D %%I in (*) DO (
 	if exist %%I\nul ( 
@@ -161,7 +161,7 @@ FLUSH PRIVILEGES;
 
 17. Create/edit `XCOLAB_BUNDLES_DIR/portal-setup-wizard.properties` and make sure it looks as follows:
 
-    ```
+    ```sh
     admin.email.from.name=ClimateColab Administrator
     liferay.home=E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR
     admin.email.from.address=no-reply@climatecolab.org
