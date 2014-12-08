@@ -1,3 +1,14 @@
+# Adding a local Tomcat Server #
+
+1. Start IntelliJ -> Go to Run -> Edit Configurations -> Add Tomcat Server -> Local 
+2. Press Configure -> Add path to your local tomcat home directory 
+3. Add the following VW options:
+`-Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx2048m -XX:MaxPermSize=768m`
+4. Go to Startup/Connection Tab
+5. Add `CATALINA_BASE` with path to your local tomcat home directory
+
+# Working with JIRA Issues in IntelliJ IDEA #
+
 For adding JIRA Issues to IntelliJ the following steps are required:
 
 * Start IntelliJ -> Go to File -> Pugings -> Browse Repositories -> Type in: Atlassian Connector for IntelliJ IDE
