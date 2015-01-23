@@ -33,7 +33,7 @@ FLUSH PRIVILEGES;
 
 2. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Let's call the directory to which the repository was downloaded `XCOLAB_SRC` ( assuming `E:\dev\XCOLAB\XCOLAB_SRC` )
 
-3. Add environment variables. **Use / instead of \ for your paths!**
+3. Add environment variables. **If you have problems, try using \ instead of / for your paths!**
 * Add `XCOLAB_SRC` to the environment variables with the value: `E:/dev/XCOLAB/XCOLAB_SRC`.  <br/>
 * Add `XCOLAB_BUNDLES_DIR` to the environment variables with the value: `E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR`.
 * Go to `XCOLAB_BUNDLES_DIR`, check tomcat version (assuming 7.0.42) and add `TOMCAT_VERSION` to the environment variables with the value: `7.0.42`.
@@ -47,6 +47,7 @@ FLUSH PRIVILEGES;
     ```sh
     liferay.auto.deploy.dir=E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR/deploy
     ```
+**If you have problems, try using \\ instead of / **
 
 5. First it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
 
@@ -167,6 +168,8 @@ FLUSH PRIVILEGES;
     setup.wizard.enabled=false
     ```
 Verify that the path to liferay.home is correct (`E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR` if you use the given path)
+**If you have problems, try using // instead of / **
+
 
 ## Test ##
 > Check https://github.com/CCI-MIT/XCoLab/wiki/Common-Pitfalls for Common Pitfalls.
@@ -183,3 +186,5 @@ Verify that the path to liferay.home is correct (`E:/dev/XCOLAB/XCOLAB_BUNDLES_D
 
     If you get the following exception: "The database contains changes from a previous upgrade attempt that failed.", modify the `Release_` MySQL table and set the `state_` column of all rows to 0.
     If you get an error that another version of Liferay is to be deployed, in the `Release_` Table change the column `buildNumber` of the row with `releaseid` = 1 according to your version of Liferay (e.g. 6201 for Liferay 6.2.1)
+    If you get the ClassNotFoundException for the class "org.xcolab.hooks.climatecolab.mailserverconfig.OverwriteMailServerConfig", try commenting the line "global.startup.events=org.xcolab.hooks.climatecolab.mailserverco#nfig.OverwriteMailServerConfig" in the portal-setup-wizard.properties file.
+    If you get the ClassNotFoundException for the class "org.xcolab.portlets.members.expando.EnsureCountryExpandoCreated", try commenting the line "application.startup.events=org.xcolab.portlets.members.expando.EnsureCountryExpandoCreated" in the portal-setup-wizard.properties file.
