@@ -145,7 +145,7 @@ FLUSH PRIVILEGES;
 
 13. Import database dump. Request it from mailto:pdeboer@mit.edu
      ```sh 
-    mysql -u xcolab_stud -pxcolab_stud xcolab < PathToYourDump.sql;
+    mysql -u liferay -pliferay xcolab < PathToYourDump.sql;
     ```
 
 14. It might be needed to increase permGen and Xmx, go to `XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/` edit setenv.bat and change permgen to 512 and Xmx to 2048 (or higher if resources are available)
