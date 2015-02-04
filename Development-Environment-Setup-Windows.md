@@ -22,7 +22,7 @@
 ```sh 
 CREATE DATABASE xcolab;
 CREATE USER 'liferay'@'localhost' IDENTIFIED BY 'liferay';
-GRANT ALL PRIVILEGES ON * . xcolab TO 'liferay'@'localhost';
+GRANT ALL PRIVILEGES ON xcolab.* TO 'liferay'@'localhost';
 FLUSH PRIVILEGES;
 ```
 > In case you are getting errors talking about date Format. Go to control panel -> region & language -> change to a U.S. type format 
