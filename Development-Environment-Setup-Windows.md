@@ -20,7 +20,7 @@
 * Open a new command prompt (Winkey + R then type cmd) and run `mysql -u root -p`, type in the password set during installation and verify that it is correctly installed.
 * Executing the following commands in the mysql shell:
 ```sh 
-CREATE DATABASE cxolab;
+CREATE DATABASE xcolab;
 CREATE USER 'liferay'@'localhost' IDENTIFIED BY 'liferay';
 GRANT ALL PRIVILEGES ON * . xcolab TO 'liferay'@'localhost';
 FLUSH PRIVILEGES;
