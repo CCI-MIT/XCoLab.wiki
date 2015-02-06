@@ -30,6 +30,8 @@
 3.1 get ROMA from https://github.com/CCI-MIT/ROMA and run `mvn clean compile install` in it's home directory
 
 4. Copy file `XCOLAB_SRC/conf/deploy.properties` to `${HOME_DIR}/.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy`
+(i.e.: liferay.auto.deploy.dir=/Users/Beatrice/projects/XCOLAB_BUNDLES_DIR/liferay-portal-6.2-ce-ga3/deploy 
+Take care that you have no spaces around the equals-sign '='). 
 
 
 5. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
