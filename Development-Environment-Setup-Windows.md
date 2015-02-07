@@ -44,9 +44,10 @@ FLUSH PRIVILEGES;
 > You can find a .bat file under XCOLAB_SRC/script/Install.bat. The script covers steps 5. to 10.
 
 4. Copy file `XCOLAB_SRC/conf/deploy.properties` to `%USERPROFILE%\.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy`. With the given paths your file would look like:
-    ```sh
+    ```
     liferay.auto.deploy.dir=E:/dev/XCOLAB/XCOLAB_BUNDLES_DIR/deploy
     ```
+
 **If you have problems, try using \\ instead of / **
 
 **If your Windows has a non-ASCII character, the %USERPROFILE% might not be read correctly by Maven. Try to change it or use a different machine.**
