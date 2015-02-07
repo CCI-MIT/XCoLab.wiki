@@ -50,7 +50,7 @@ FLUSH PRIVILEGES;
 
 **If you have problems, try using \\ instead of / **
 
-**If your Windows has a non-ASCII character, the %USERPROFILE% might not be read correctly by Maven. Try to change it or use a different machine.**
+*If your Windows has a non-ASCII character, the %USERPROFILE% might not be read correctly by Maven. Try to change it or use a different machine.*
 
 5. First it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
 
