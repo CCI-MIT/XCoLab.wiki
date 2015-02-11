@@ -31,7 +31,7 @@
 
 4. Copy file `XCOLAB_SRC/conf/deploy.properties` to `${HOME_DIR}/.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy`
 (i.e.: liferay.auto.deploy.dir=/Users/Beatrice/projects/XCOLAB_BUNDLES_DIR/deploy 
-Take care that you have no spaces around the equals-sign '='). 
+Take care that you have no spaces around the equals-sign '=' or after "/deploy"). 
 
 
 5. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
@@ -95,7 +95,7 @@ Take care that you have no spaces around the equals-sign '=').
     for each PORTLET go to PORTLET directory and execute
     mvn compile package liferay:deploy
 
-    (ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deployALL.sh`)
+    (ie you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deployALL.sh`). You can ignore the error when deploying XCOLAB_SRC/portlets/userprofilenew-portlet
 
     ```sh
     for D in *; do
