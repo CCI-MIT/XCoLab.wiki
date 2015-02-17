@@ -116,7 +116,7 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     ```xml
     <Resource auth="Container" driverClassName="com.mysql.jdbc.Driver" maxActive="100" maxIdle="30" maxWait="10000" name="jdbc/LiferayPool" password="liferay" type="javax.sql.DataSource" url="jdbc:mysql://localhost:3306/xcolab?useUnicode=true&amp;characterEncoding=UTF-8&amp;useFastDateParsing=false" username="liferay"/>
     ```
- Here you can also set the port (if 8080 doesn't work, try 8081).
+ By editing the 'server.xml' file, you can also set the port (if 8080 doesn't work, try 8081).
 
 11. Copy `XCOLAB_SRC/conf/portal-ext.properties` to `XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes`
 
