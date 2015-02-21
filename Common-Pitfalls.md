@@ -57,3 +57,12 @@ Loading file:[Tomcat Home Folder]/webapps/plansProposalsFacade-portlet/WEB-INF/c
 5. Restart Tomcat
 
 ***
+
+**ClassLoader Problems of any kind**
+Here are a few links that might be useful when facing ClassLoader problems:
+
+1. https://www.liferay.com/web/pmesotten/blog/-/blogs/classloading-in-liferay
+2. http://charles.forsythe.name/home/-/blogs/classloading-liferay-tomcat-and-hell 
+3. http://tmjee.blogspot.ch/2012/03/sharing-liferays-portal-classloader.html 
+
+***
