@@ -35,3 +35,8 @@ And that is it. Click on Ok to save your changes, then start the debugging sessi
 If all the configuration is set up correctly, you should see a notice that the IDE has successfully connected to the target VM in the Debug tab in the bottom console.
 
 Please, note that you should be able to configure also other IDEs such as Eclipse, NetBeans, JDeveloper, etc. for remote debugging with Tomcat.
+
+# Usefull commands for your Testserver
+1. download stuff: weget URL
+2. curl if wget is not available
+3. import database: cat 20141202.sql.bz2 | bunzip2 | mysql -u user -ppassword database_name
