@@ -37,6 +37,6 @@ If all the configuration is set up correctly, you should see a notice that the I
 Please, note that you should be able to configure also other IDEs such as Eclipse, NetBeans, JDeveloper, etc. for remote debugging with Tomcat.
 
 # Usefull commands for your Testserver
-1. download stuff: weget URL
+1. download stuff: wget URL
 2. curl if wget is not available
 3. import database: cat 20141202.sql.bz2 | bunzip2 | mysql -u user -ppassword database_name
