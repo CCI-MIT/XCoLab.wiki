@@ -59,8 +59,7 @@ Loading file:[Tomcat Home Folder]/webapps/plansProposalsFacade-portlet/WEB-INF/c
 ***
 
 **ClassLoader Problems of any kind**
-To check which classes tomcat is loading add: -verbose:class to your tomcat parameters.
-
+To check which classes tomcat is loading add: **-verbose:class** to your tomcat parameters.
 Here are a few links that might be useful when facing ClassLoader problems:
 
 1. https://www.liferay.com/web/pmesotten/blog/-/blogs/classloading-in-liferay
