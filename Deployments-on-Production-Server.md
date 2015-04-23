@@ -27,8 +27,8 @@ Perform a database backup
 
 ```sh
 cd ~/db
-mkdir 2014.XX.XX
-cd 2014.XX.XX
+mkdir 2015.XX.XX
+cd 2015.XX.XX
 mysqldump -u xcolab -p xcolab2 > xcolab2.sql
 ```
 
