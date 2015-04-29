@@ -146,10 +146,17 @@ FLUSH PRIVILEGES;
     copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
     ```
 
-13. Import database dump. Request it from mailto:pdeboer@mit.edu. Before the import, make sure that your database uses "utf8mb4 collation" encoding.
+13. Import database dump. Request it from mailto:pdeboer@mit.edu.
      ```sh 
     mysql -u liferay -pliferay xcolab < PathToYourDump.sql;
     ```
+Before the import, make sure that your database uses "utf8mb4 collation" encoding.
+```sh
+mysql -u xcolab_stud1 -pxcolab_stud1
+CREATE DATABASE xcolab
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
+ ```
 
 14. It might be needed to increase permGen and Xmx, go to `XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/` edit setenv.bat and change permgen to 512 and Xmx to 2048 (or higher if resources are available)
 
