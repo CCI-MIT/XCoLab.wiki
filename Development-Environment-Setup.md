@@ -132,6 +132,7 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
 Before the import, make sure that your database uses "utf8mb4 collation" encoding:
 
 ```sh
+mysql -u xcolab_username -pxcolab_password
 CREATE DATABASE xcolab
     CHARACTER SET utf8mb4
     COLLATE utf8mb4_unicode_ci;
