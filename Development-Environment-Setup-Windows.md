@@ -146,7 +146,7 @@ FLUSH PRIVILEGES;
     copy XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
     ```
 
-13. Import database dump. Request it from mailto:pdeboer@mit.edu
+13. Import database dump. Request it from mailto:pdeboer@mit.edu. Before the import, make sure that your database uses "utf8mb4 collation" encoding.
      ```sh 
     mysql -u liferay -pliferay xcolab < PathToYourDump.sql;
     ```
