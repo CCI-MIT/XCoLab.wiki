@@ -127,7 +127,9 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     cp XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
     ```
 
-13. Import database dump. set up db user & password (if you used the supplied <context/> it is liferay:liferay). Before the import, make sure that your database uses "utf8mb4 collation" encoding.
+13. Import database dump. set up db user & password (if you used the supplied <context/> it is liferay:liferay). 
+
+Before the import, make sure that your database uses "utf8mb4 collation" encoding:
 
 ```sh
 CREATE DATABASE xcolab
