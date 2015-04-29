@@ -129,6 +129,12 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
 
 13. Import database dump. set up db user & password (if you used the supplied <context/> it is liferay:liferay). Before the import, make sure that your database uses "utf8mb4 collation" encoding.
 
+```sh
+CREATE DATABASE xcolab
+    CHARACTER SET utf8mb4
+    COLLATE utf8mb4_unicode_ci;
+ ```
+
 14. It might be needed to increase permGen and Xmx, go to `XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/` edit setenv.sh and change permgen to 512 and Xmx to 2048 (or higher if resources are available)
 
 15. Unzip simulation client lib into `XCOLAB_BUNDLES_DIR/tomcat-xxx/lib/ext`
