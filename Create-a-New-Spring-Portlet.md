@@ -67,9 +67,6 @@ You can add hints to your new models if desired.
 Reinstall the plansProposalFacade-service now:
 
 ```sh
-cd $XCOLAB_HOME/services/plansProposalsFacade
-mvn install -N
-
 cd $XCOLAB_HOME/services/plansProposalsFacade/plansProposalsFacade-portlet-service
 mvn compile package install
 
