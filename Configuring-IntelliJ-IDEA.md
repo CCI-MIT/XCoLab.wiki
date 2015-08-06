@@ -8,6 +8,10 @@ Or on a Mac: `-Dfile.encoding=UTF8 -Dorg.apache.catalina.loader.WebappClassLoade
 4. Go to Startup/Connection Tab
 5. Add `CATALINA_BASE` with path to your local tomcat home directory (in "Run" and "Debug"!)
 
+If you get an error that IntelliJ can't connect to the server, try these additional steps:
+1. Add the following lines to CATALINA_OPTS in `XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/setenv.sh` (or `.bat` on Windows): `-Dcom.sun.management.jmxremote -Dcom.sun.management.jmxremote. port=8050 -Dcom.sun.management.jmxremote.ssl=false -Dcom.sun.management.jmxremote.authenticate=false`
+2. Edit the tomcat configuration you just created in IntelliJ (Run -> Edit Configurations -> [your tomcat server]) and set the JMX port to 8050 (or whatever port you specified in step 1)
+
 # Working with JIRA Issues in IntelliJ IDEA #
 
 For adding JIRA Issues to IntelliJ the following steps are required:
