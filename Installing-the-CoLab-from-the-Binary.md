@@ -22,4 +22,5 @@ We assume that you have a working installation of Java 7 (`JAVA_HOME` most be se
 7.Define the amount memory you’d like to equip the CoLab with. We recommend at least 5GB Heap space (-Xmx) and 1GB PermGen. You can edit the defaults in `BUNDLES/tomcat-7.0.42/bin/setenv.sh`  
 
 8.All done!  Start the server by calling startup.sh in `BUNDLES/tomcat-7.0.42/bin`: `sh startup.sh`
+
 9.Watch the logs `tail -f BUNDLES/tomcat-7.0.42/logs/catalina.out`. If you see an exception about Expando, don't worry about it. 
