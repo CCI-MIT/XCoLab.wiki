@@ -24,3 +24,8 @@ We assume that you have a working installation of Java 7 (`JAVA_HOME` most be se
 8.All done!  Start the server by calling startup.sh in `BUNDLES/tomcat-7.0.42/bin`: `sh startup.sh`
 
 9.Watch the logs `tail -f BUNDLES/tomcat-7.0.42/logs/catalina.out`. If you see an exception about Expando, don't worry about it. 
+
+
+### Other
+
+* In case you'd like to allow your CoLab instance to send emails (use with caution), please add a file called `.xcolab.sendmails` to your BUNDLES directory. You can then configure your e-Mail settings in the control panel under `Server Administration`
