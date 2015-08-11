@@ -30,3 +30,4 @@ We assume that you have a working installation of Java 7 (`JAVA_HOME` most be se
 
 * In case you'd like to allow your CoLab instance to send emails (use with caution), please add a file called `.xcolab.sendmails` to your BUNDLES directory. You can then configure your e-Mail settings in the control panel under `Server Administration`
 * The anonymized database dumps shared by us have an Admin Account set up already for you. Username: `user10144` Password: `colab123`. In fact, you can log in as any user with that password. 
+* The binary that's used as a basis for this setup guide does NOT include any avatars or search indices. After setting up your instance, you might want to rebuild the search index using the control panel, under `Server Administration` 
