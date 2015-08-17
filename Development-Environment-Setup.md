@@ -17,6 +17,8 @@
 
 3. Install maven (on Mac OS with homebrew: `brew install mvn`)
 
+4. Install mysql (on Mac OS you can install it with homebrew using these instructions: https://coderwall.com/p/os6woq/uninstall-all-those-broken-versions-of-mysql-and-re-install-it-with-brew-on-mac-mavericks)
+
 
 # Setup for Development #
 
