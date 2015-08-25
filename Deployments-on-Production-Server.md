@@ -96,5 +96,5 @@ sudo /etc/init.d/httpd restart
 Send emails to people who have subscribed for updates
 
 ```sh
-php ~/scripts/sendEmails.php
+php ~/XCoLab/other/maintenance/scripts/sendEmails.php 
 ```
