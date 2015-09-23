@@ -74,7 +74,12 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     mvn compile package liferay:deploy 
     ```
 
-    if you get an mvn compilation error while invoking the command disable the execution of tests,    
+    if you get a mvn error while maven is downloading the file `jdbc-stdext-2.0.jar`, you can manually download it and install it with the following command (executed in the folder that contains the jar):
+    ```sh
+    mvn install:install-file -Dfile=jdbc-stdext-2.0.jar -Dpackaging=jar -DgroupId=javax.sql -DartifactId=jdbc-stdext -Dversion=2.0
+    ````
+
+    if you get a different mvn compilation error while invoking the command disable the execution of tests,    
     i.e. `mvn compile package liferay:deploy -DskipTests=true`
 
 9. Install theme, layout tmpl and hooks
