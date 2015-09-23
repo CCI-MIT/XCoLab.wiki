@@ -19,8 +19,8 @@
 
 4. Install mysql. On Mac OS with homebrew:
    ```sh
-   brew install mysql`
-   `mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp`
+   brew install mysql
+   mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
    ```
 
 5. Make sure mysql is running. On Mac OS with homebrew: 
