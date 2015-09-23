@@ -2,7 +2,7 @@
 
 1. Install Java JDK 7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
-2. Determine the Java home directory path (under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure).
+2. Determine the Java home directory path (under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure). Make sure you are using JDK 7, as JDK 8 will cause compilations errors.
  Update your profile file to export your Java home directory env variable:
 
     ```sh
@@ -12,10 +12,10 @@
     Add the line:
 
     ```sh
-    export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_60.jdk/Contents/Home
+    export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home
     ```
 
-3. Install maven (on Mac OS with homebrew: `brew install mvn`)
+3. Install maven (on Mac OS with homebrew: `brew install mvn` or `brew install mvn`)
 
 4. Install mysql (on Mac OS you can install it with homebrew using these instructions: https://coderwall.com/p/os6woq/uninstall-all-those-broken-versions-of-mysql-and-re-install-it-with-brew-on-mac-mavericks)
 
