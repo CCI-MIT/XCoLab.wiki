@@ -15,7 +15,7 @@
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home
     ```
 
-3. Install maven (on Mac OS with homebrew: `brew install mvn` or `brew install mvn`)
+3. Install maven (on Mac OS with homebrew: `brew install mvn` or `brew install maven`)
 
 4. Install mysql (on Mac OS you can install it with homebrew using these instructions: https://coderwall.com/p/os6woq/uninstall-all-those-broken-versions-of-mysql-and-re-install-it-with-brew-on-mac-mavericks)
 
