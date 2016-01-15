@@ -2,7 +2,7 @@
 
 1. Install Java JDK 7 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
 
-2. Determine the Java home directory path (under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure). Make sure you are using JDK 7, as JDK 8 will cause compilations errors.
+2. Determine the Java home directory path (under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.7.0_79.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure). Make sure you are using JDK 7, as JDK 8 will cause runtime errors.
  Update your profile file to export your Java home directory env variable:
 
     ```sh
