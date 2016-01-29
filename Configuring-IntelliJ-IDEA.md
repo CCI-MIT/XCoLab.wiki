@@ -2,7 +2,7 @@
 
 1. Start IntelliJ -> Go to Run -> Edit Configurations -> Add Tomcat Server -> Local 
 2. Press Configure -> Add path to your local tomcat home directory 
-3. Add the following VW options:
+3. Add the following VM options:
 `-Dfile.encoding=UTF8 -Djava.net.preferIPv4Stack=true -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Duser.timezone=GMT -Xmx2048m -XX:MaxPermSize=768m`
 Or on a Mac: `-Dfile.encoding=UTF8 -Dorg.apache.catalina.loader.WebappClassLoader.ENABLE_CLEAR_REFERENCES=false -Xmx6G -XX:MaxPermSize=2024m -Dorg.apache.el.parser.SKIP_IDENTIFIER_CHECK=true -Duser.language=en -Duser.region=US -Dlog4j.ignoreTCL=true`
 4. Go to Startup/Connection Tab
