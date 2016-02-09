@@ -20,7 +20,7 @@ The steps how to add an existing portlet to a page are described in this [explan
 
 All advanced features of the XCoLab platform, such as the contests with its different phases and proposals, the messaging system or the activity feed, are realized using portlets. You can get an overview over the custom parts of the platform by browsing through the portlets directory. 
 
-The template and CSS files which define the design and look of the web platform are found in `themes/climatecolab-theme`.
+The template and CSS files which define the design and look of the web platform are found in `themes/climatecolab-theme`. If you change any of the CSS code, you need to run `mvn clean compile liferay:build-css package liferay:deploy` inside this directory.
 
 
 ## Get Started
