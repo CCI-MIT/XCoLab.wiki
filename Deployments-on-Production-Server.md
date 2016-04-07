@@ -3,7 +3,7 @@ We have a logic in place that will display a maintenance page while we are doing
 1.) Activate maintenance mode
 
 ```sh
-sudo vi /etc/httpd/conf.d/virtualhosts.conf
+sudo vim /etc/httpd/conf.d/virtualhosts.conf
 ```
 
 Comment these two lines
@@ -41,24 +41,16 @@ cd ~/XColab
 git pull origin master
 ```
 
-Deploy facade
+Check which portlets/modules have change and redeploy them accordingly. Whenever the service layer changes, make sure you do a full re-deployment:
 
 ```sh
-./installAndDeployService.sh
+cd ~/XCoLab/
+sh ./deployColab.sh 
 ```
 
-Watch the logs using `tail -f` and wait, until the facade is deployed correctly:
+Watch the logs using `tail -f` and wait, until everything is deployed correctly:
 
-```
-Reloading Context with name [/loginregister-portlet] is completed
-```
-
-Deploy portlets
-
-```sh
-cd ~/XCoLab/portlets/
-./deployALL.sh 
-```
+After service builder changes, database migration will take a very long time - be careful not to restart tomcat during the migration.
 
 Shutdown the tomcat instance
 
