@@ -1,7 +1,7 @@
 In many cases, you don't need to have a full running development environment. All you need is a running instance of the CoLab. Please follow the this guide to set such an instance up on your machine. 
 We assume that you have a working installation of Java 7 (`JAVA_HOME` most be set correctly) and MySQL 5.1 (or MariaDB) on your machine. 
 
-1. Download bundles.tgz
+1. Download bundles.tgz (ask Patrick where to find it)
 2. Edit `BUNDLES/portal-setup-wizard.properties`. Set correct path to `liferay.home` (the BUNDLES directory) 
 3.	Create a new MySQL Database (collation=utf8mb4) and a user for it. Assign the user all permissions to this database.
 4.	Import the MySQL Dump into this database: `cat dump.sql.bz2 | bunzip2 | mysql -u MYUSER -p  MYDATABASE`
