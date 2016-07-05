@@ -115,9 +115,10 @@ done
     mvn compile package liferay:deploy -DskipTests=true
     ```
 
-    if you get a mvn error while maven is downloading the file `jdbc-stdext-2.0.jar`, you can manually download it and install it with the following command (executed in the folder that contains the jar):
+    if you get a mvn error while maven is downloading the file `jdbc-stdext-2.0.jar` or `jta-1.0.1B.jar`, you can manually download it and install it with the following command (executed in the folder that contains the jar):
     ```sh
     mvn install:install-file -Dfile=jdbc-stdext-2.0.jar -Dpackaging=jar -DgroupId=javax.sql -DartifactId=jdbc-stdext -Dversion=2.0
+    mvn install:install-file -Dfile=jta-1.0.1B.jar -Dpackaging=jar -DgroupId=javax.transaction -DartifactId=jta -Dversion=1.0.1B
     ````
 
     Note that you need to deactivate tests by adding the skipTests flag: `mvn compile package liferay:deploy -DskipTests=true`
