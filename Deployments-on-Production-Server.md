@@ -88,5 +88,5 @@ sudo /etc/init.d/httpd restart
 Send emails to people who have subscribed for updates
 
 ```sh
-php ~/XCoLab/other/maintenance/climatecolab/scripts/sendEmails.php 
+php /var/www/html/scripts/sendEmails.php 
 ```
