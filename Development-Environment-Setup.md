@@ -63,7 +63,7 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     XCOLAB_SRC/microservices
     XCOLAB_SRC/microservices/clients
     XCOLAB_SRC/microservices/services
-    XCOLAB_SRC/microservices/utils
+    XCOLAB_SRC/microservices/util
     ```
 
 0. Install utility libraries
