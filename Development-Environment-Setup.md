@@ -76,9 +76,17 @@ cd XCOLAB_SRC/microservices/util/service-utils
 mvn compile package install
 ```
 
-0. Install the client libraries. You can use following bash script, which is also located at `XCOLAB_SRC/deployClients.sh`:
+0. Install the client libraries. Make sure you install admin-client and members-client first, as other clients depend on them. You can use following bash script:
 
 ```
+cd XCOLAB_SRC/microservices/clients/admin-client
+mvn clean compile package install clean
+cd ../../..
+
+cd XCOLAB_SRC/microservices/clients/members-client
+mvn clean compile package install clean
+cd ../../..
+
 cd XCOLAB_SRC/microservices/clients
 for D in *; do
     if [ -d "${D}" ]; then
