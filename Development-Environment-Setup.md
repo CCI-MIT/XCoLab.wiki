@@ -76,10 +76,10 @@ mvn compile package install
 
 0. Now put all missing "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
 
-    ```
-    XCOLAB_SRC/microservices/clients
-    XCOLAB_SRC/microservices/services
-    ```
+```
+XCOLAB_SRC/microservices/clients
+XCOLAB_SRC/microservices/services
+```
 
 0. Install the client libraries. Make sure you install admin-client and members-client first, as other clients depend on them. You can use following bash script:
 
