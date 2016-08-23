@@ -4,7 +4,6 @@
 
 0. Determine the Java home directory path (for JDK 8). Under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.8.0_91.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure.
  Update your profile file to export your Java home directory env variable:
-
     ```sh
     nano ~/.profile
     ```
@@ -51,7 +50,6 @@ $chmod +x *.sh
 Take care that you have no spaces around the equals-sign '=' or after "/deploy"). 
 
 0. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
-
     ```
     XCOLAB_SRC
     XCOLAB_SRC/taglibs
@@ -65,7 +63,6 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     ```
 
 0. Install utility libraries
-
     ```
     cd XCOLAB_SRC/microservices/util/xcolab-utils
     mvn compile package install
@@ -75,36 +72,33 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     ```
 
 0. Now put all missing "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
-
     ```
     XCOLAB_SRC/microservices/clients
     XCOLAB_SRC/microservices/services
     ```
 
 0. Install the client libraries. Make sure you install admin-client and members-client first, as other clients depend on them. You can use following bash script:
+    ```
+    cd XCOLAB_SRC/microservices/clients/admin-client
+    mvn clean compile package install clean
+    cd ../../..
 
-```
-cd XCOLAB_SRC/microservices/clients/admin-client
-mvn clean compile package install clean
-cd ../../..
+    cd XCOLAB_SRC/microservices/clients/members-client
+    mvn clean compile package install clean
+    cd ../../..
 
-cd XCOLAB_SRC/microservices/clients/members-client
-mvn clean compile package install clean
-cd ../../..
-
-cd XCOLAB_SRC/microservices/clients
-for D in *; do
-    if [ -d "${D}" ]; then
-        cd $D
-		pwd
-		mvn clean compile package install clean
-		cd ..
-    fi
-done
-```
+    cd XCOLAB_SRC/microservices/clients
+    for D in *; do
+        if [ -d "${D}" ]; then
+            cd $D
+    	    	    pwd
+		    mvn clean compile package install clean
+		    cd ..
+        fi
+    done
+    ```
 
 0. Install plansProposalsFacade-service
-
     ```sh
     cd XCOLAB_SRC/services/plansProposalsFacade
     mvn install -N
@@ -170,18 +164,17 @@ done
     ```
 
 0. Install all services. You can use following bash script, which is also located at `XCOLAB_SRC/deployServices.sh`:
-
-```
-cd XCOLAB_SRC/microservices/services
-for D in *-service; do
-    if [ -d "${D}" ]; then
-        cd $D
-        pwd
-        mvn clean compile package spring-boot:repackage
-        cd ..
-    fi
-done
-```
+    ```
+    cd XCOLAB_SRC/microservices/services
+    for D in *-service; do
+        if [ -d "${D}" ]; then
+            cd $D
+            pwd
+            mvn clean compile package spring-boot:repackage
+            cd ..
+        fi
+    done
+    ```
 
 0. Edit file `XCOLAB_BUNDLES_DIR/tomcat-xxx/conf/context.xml`
 
@@ -195,22 +188,23 @@ done
 0. Copy `XCOLAB_SRC/conf/portal-ext.properties` to `XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes`
 
 0. Copy images
-
     ```sh
     mkdir XCOLAB_BUNDLES_DIR/tomcat-7.0.42/webapps/ROOT/WEB-INF/classes/images
     cp XCOLAB_SRC/conf/member_photo.png XCOLAB_BUNDLES_DIR/tomcat-xxx/webapps/ROOT/WEB-INF/classes/images/
     ```
 
-0. Import database dump. set up db user & password (for the `context.xml` set above, it's liferay:liferay). 
+0. Create a database that uses "utf8mb4 collation" encoding and specify a user & password (for the `context.xml` set above, it's liferay:liferay).:
+    ```sh
+    mysql -u liferay -p 
+    CREATE DATABASE xcolab
+        CHARACTER SET utf8mb4
+        COLLATE utf8mb4_unicode_ci;
+     ```
 
-Before the import, make sure that your database uses "utf8mb4 collation" encoding:
-
-```sh
-mysql -u xcolab_username -pxcolab_password
-CREATE DATABASE xcolab
-    CHARACTER SET utf8mb4
-    COLLATE utf8mb4_unicode_ci;
- ```
+0. Import newest database dump (ask Patrick for it):
+    ```
+    cat dump.sql.bz2 | bunzip2 | mysql -u liferay -p xcolab 
+    ```
 
 0. Change `XCOLAB_BUNDLES_DIR/tomcat-xxx/bin/setenv.sh` to increase PermGen and set the Java Home path for *JDK 7*. At least you should use an xmx of 2048 and permgen of 512, but preferrably more if you can. Make sure you set the path to JDK version 7, as version 8 will lead to runtime errors.
 
@@ -221,7 +215,7 @@ CREATE DATABASE xcolab
     unzip XCOLAB_SRC/other/simulation-client.zip 
     ```
 
-0. Download `document_library.zip` and unpack it in `XCOLAB_BUNDLES_DIR/data`
+0. Download `document_library.zip` (ask Patrick for it) and unpack it in `XCOLAB_BUNDLES_DIR/data`
 
 0. Edit `XCOLAB_BUNDLES_DIR/portal-setup-wizard.properties` and verify the path to liferay.home is correct (`/Users/pdeboer/Documents/liferay/liferay-portal-6.2.0-ce-ga1` on my system)
 
@@ -242,13 +236,14 @@ CREATE DATABASE xcolab
 
 0. Start the microservice server:
 
- ```sh
+    ```sh 
     XCOLAB_BUNDLES_DIR/apache-tomcat-8.0.33/bin/startup.sh
     ```
 
 0. Follow the logs:
-```tail -f
-    XCOLAB_BUNDLES_DIR/apache-tomcat-8.0.33/logs/catalina.out
+
+    ```
+    tail -f XCOLAB_BUNDLES_DIR/apache-tomcat-8.0.33/logs/catalina.out
     ```
 
 0. If you're working on one of our test servers: Reset the e-Mail settings (Control Panel / Server Admin / Mail. Set the credentials for the SMTP server to something that doesn't work)
