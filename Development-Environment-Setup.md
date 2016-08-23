@@ -147,10 +147,7 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     cd XCOLAB_SRC/portlets
     ```
 
-    for each PORTLET go to PORTLET directory and execute
-    ```sh
-    mvn compile package liferay:deploy
-    ```
+    for each PORTLET go to PORTLET directory and execute: `mvn compile package liferay:deploy`
 
     (you can use following bash script, which is also located at `XCOLAB_SRC/portlets/deployALL.sh`).
 
