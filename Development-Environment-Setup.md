@@ -230,8 +230,8 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     tail -f XCOLAB_BUNDLES_DIR/tomcat-xxx/logs/catalina.out
     ```
 
-    If you get the following exception: "The database contains changes from a previous upgrade attempt that failed.", modify the `Release_` MySQL table and set the `state_` column of all rows to 0.
-    If you get an error that another version of Liferay is to be deployed, in the `Release_` Table change the column `buildNumber` of the row with `releaseid` = 1 according to your version of Liferay (e.g. 6201 for Liferay 6.2.1)
+    If you get the following exception: "The database contains changes from a previous upgrade attempt that failed.", modify the `Release_` MySQL table and set the `state_` column of all rows to 0: `use xcolab; update Release_ set state_=0;´.
+    If you get an error that another version of Liferay is to be deployed, in the `Release_` Table change the column `buildNumber` of the row with `releaseid` = 1 according to your version of Liferay (e.g. 6201 for Liferay 6.2.1): `use xcolab; update Release_ set buildNumber=6204 where releaseid=1;´
 
 0. Start the microservice server:
 
