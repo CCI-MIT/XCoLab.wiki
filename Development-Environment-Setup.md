@@ -244,5 +244,6 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     ```
     tail -f XCOLAB_BUNDLES_DIR/apache-tomcat-8.0.33/logs/catalina.out
     ```
+If the log gets stuck at `Loading file:/Users/pdeboer/XCOLAB_BUNDLES_DIR/tomcat-xxx/temp/19-sync-web/WEB-INF/classes/portal.properties`, liferay is backing up its database initially, which might take some time.
 
 0. If you're working on one of our test servers: Reset the e-Mail settings (Control Panel / Server Admin / Mail. Set the credentials for the SMTP server to something that doesn't work)
