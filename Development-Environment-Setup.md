@@ -66,6 +66,7 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     cd XCOLAB_SRC/microservices/util/service-utils
     mvn compile package install
     ```
+    Make sure you have the correct version of JAVA JDK installed and set in the system PATH environment variable.    
 
 0. Now put all missing "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
     ```
