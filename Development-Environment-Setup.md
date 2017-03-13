@@ -84,6 +84,8 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     XCOLAB_SRC/microservices/clients/modeling-client
     XCOLAB_SRC/microservices/clients/contestproposal-client
     ```
+You may require to compile ROMA client. You can cd to this folder after downloading and unzipping the ROMA master from git which is located at this URL. Then after cd to core and client folders inside master folder ROMA-master/core  or ROMA-master/client. You can do this do mvn -DskipTests clean install  in first the folder called 'core' and then the folder called 'client'. https://github.com/jintrone/ROMA
+
 0. Now we install entity-utils itself with mvn clean compile package install clean:
     ```
     XCOLAB_SRC/microservices/util/entity-utils/
