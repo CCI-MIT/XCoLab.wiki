@@ -42,11 +42,15 @@ $chmod +x *.sh
 0. Create a file at you user directory home with the name .xcolab.application.properties
 
 0. Copy file `XCOLAB_SRC/microservices/services/src/main/resources/application.properties` to `~/.xcolab.application.properties` and edit it to match your local configuration for mysql and your (fake) smtp server
-
+    ```
+    cp XCOLAB_SRC/microservices/services/src/main/resources/application.properties ~/.xcolab.application.properties
+    ```
 0. Copy file `XCOLAB_SRC/conf/deploy.properties` to `~/.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy` (No need to create the deploy folder)
 (i.e.: liferay.auto.deploy.dir=/Users/Beatrice/projects/XCOLAB_BUNDLES_DIR/deploy 
 Take care that you have no spaces around the equals-sign '=' or after "/deploy"). 
-
+    ```
+    cp XCOLAB_SRC/conf/deploy.properties ~/.xcolab.deploy.properties
+    ```
 0. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
     ```
     XCOLAB_SRC
