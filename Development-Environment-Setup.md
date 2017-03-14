@@ -43,7 +43,7 @@ In order to run the XCoLab locally, you will need Mysql:
 
 0. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Lets call the directory to which the repository was downloaded `XCOLAB_SRC`.
 
-0. Create a file at you user directory home with the name .xcolab.application.properties
+0. Create a file in your home directory with the name .xcolab.application.properties
 
 0. Copy file `XCOLAB_SRC/microservices/services/src/main/resources/application.properties` to `~/.xcolab.application.properties` and edit it to match your local configuration for mysql and your (fake) smtp server
     ```
