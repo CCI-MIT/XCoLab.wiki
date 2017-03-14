@@ -2,6 +2,8 @@
 
 ## Java
 
+The XCoLab is written in Java. You will need Java 8 to run compile and run the project:
+
 1. Install Java (JDK 8) from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 2. Determine the Java home directory path (for JDK 8). Under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.8.0_91.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure.
  Update your profile file to export your Java home directory env variable:
@@ -17,11 +19,13 @@
 
 ## Maven
 
-We are using maven to build the project. On Mac OS you can install maven with homebrew: `brew install mvn` or `brew install maven`
+You will need to have the build tool "maven" installed to compile the project:
+
+1. Install maven. On Mac OS you can install maven with homebrew: `brew install mvn` or `brew install maven`
 
 ## Mysql
 
-We are using Mysql as our database.
+In order to run the XCoLab locally, you will need Mysql:
 
 1. Install mysql. On Mac OS with homebrew:
    ```sh
