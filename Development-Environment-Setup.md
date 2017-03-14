@@ -23,7 +23,7 @@ We are using maven to build the project. On Mac OS you can install maven with ho
 
 We are using Mysql as our database.
 
-1. Intall mysql. On Mac OS with homebrew:
+1. Install mysql. On Mac OS with homebrew:
    ```sh
    brew install mysql
    mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
