@@ -1,6 +1,6 @@
 # Required Software #
 
-0. Install Java JDK 7 and JDK 8 from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html and http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+0. Install Java (JDK 8) from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 0. Determine the Java home directory path (for JDK 8). Under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.8.0_91.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure.
  Update your profile file to export your Java home directory env variable:
@@ -30,13 +30,6 @@
 
 # Setup for Development #
 
-0. Lets call our deployment folder `XCOLAB_BUNDLES_DIR`
-
-0. Download tomcat 8 and unzip it in XCOLAB_BUNDLES_DIR. The tomcat root directory should be `XCOLAB_BUNDLES_DIR\apache-tomcat-8.0.33`. Make sure you use that exact name (including the version).
-
-0. Remember to change permissions in tomcat's bin folder for executable flags to all scripts  
-$chmod +x *.sh
-
 0. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Lets call the directory to which the repository was downloaded `XCOLAB_SRC`.
 
 0. Create a file at you user directory home with the name .xcolab.application.properties
@@ -45,62 +38,7 @@ $chmod +x *.sh
     ```
     cp XCOLAB_SRC/microservices/services/src/main/resources/application.properties ~/.xcolab.application.properties
     ```
-0. Copy file `XCOLAB_SRC/conf/deploy.properties` to `~/.xcolab.deploy.properties`, edit that file and set `liferay.auto.deploy.dir` to `XCOLAB_BUNDLES_DIR/deploy` (No need to create the deploy folder)
-(i.e.: liferay.auto.deploy.dir=/Users/Beatrice/projects/XCOLAB_BUNDLES_DIR/deploy 
-Take care that you have no spaces around the equals-sign '=' or after "/deploy"). 
-    ```
-    cp XCOLAB_SRC/conf/deploy.properties ~/.xcolab.deploy.properties
-    ```
-0. Now it's needed to put all "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
-    ```
-    XCOLAB_SRC
-    XCOLAB_SRC/microservices
-    XCOLAB_SRC/microservices/util
-    ```
 
-0. Install utility libraries
-    ```
-    cd XCOLAB_SRC/microservices/util/xcolab-utils
-    mvn compile package install
-
-    cd XCOLAB_SRC/microservices/util/service-utils
-    mvn compile package install
-    ```
-    Make sure you have the correct version of JAVA JDK installed and set in the system PATH environment variable.    
-
-0. Now put all missing "parent" artifacts in local maven repository, execute `mvn install -N` in following dirs
-    ```
-    XCOLAB_SRC/microservices/clients
-    XCOLAB_SRC/microservices/services
-    ```
-
-0. Now we install entity utils dependencies by compiling with mvn clean compile package install clean :
-    ```
-    XCOLAB_SRC/microservices/clients/emails-client
-    XCOLAB_SRC/microservices/clients/members-client
-    XCOLAB_SRC/microservices/clients/admin-client
-    XCOLAB_SRC/microservices/clients/comment-client
-    XCOLAB_SRC/microservices/clients/activities-client
-    XCOLAB_SRC/microservices/clients/modeling-client
-    XCOLAB_SRC/microservices/clients/contestproposal-client
-    ```
-0. Now we install entity-utils itself with mvn clean compile package install clean:
-    ```
-    XCOLAB_SRC/microservices/util/entity-utils/
-    ```
-0. Install the client libraries. Make sure you install the clients on the step above first, as other clients depend on them. You can use following bash script:
-    ```
-
-    cd XCOLAB_SRC/microservices/clients
-    for D in *; do
-        if [ -d "${D}" ]; then
-            cd $D
-    	    	    pwd
-		    mvn clean compile package install clean
-		    cd ..
-        fi
-    done
-    ```
 0. Create a database that uses "utf8mb4 collation" encoding and specify a user & password:
     ```sh
     mysql -u root -p 
@@ -114,41 +52,12 @@ Take care that you have no spaces around the equals-sign '=' or after "/deploy")
     cat dump.sql.bz2 | bunzip2 | mysql -u liferay -p xcolab 
     ```
 
-0. Install all services. You can use following bash script, which is also located at `XCOLAB_SRC/deployServices.sh`:
-    ```
-    cd XCOLAB_SRC/microservices/services
-    for D in *-service; do
-        if [ -d "${D}" ]; then
-            cd $D
-            pwd
-            mvn clean compile package spring-boot:repackage
-            cd ..
-        fi
-    done
-    ```
+0. Make sure you are in the root directory of the repository: (`cd XCOLAB_SRC`)
 
-0. Start the microservice server:
+0. Build the whole project by running `mvn package` (this downloads all dependencies, which may take a few minutes the first time).
 
-    ```sh 
-    XCOLAB_BUNDLES_DIR/apache-tomcat-8.0.33/bin/startup.sh
-    ```
+0. Start the servers: `./startAll.sh` (this may take a few minutes, it will be much faster when you only restart some servers).
 
-0. Follow the logs:
+0. You can follow all the logs with this utility script: `./tailAll.sh`
 
-    ```
-    tail -f XCOLAB_BUNDLES_DIR/apache-tomcat-8.0.33/logs/catalina.out
-    ```
-0. Compile the view layer with:
-
-0. Start the microservice server:
-
-    ```sh 
-        sh XCOLAB_SRC/deployView.sh
-    ```
-0. After all microservices have started at the apache server, start the view:
-    ```sh 
-        cd XCOLAB_SRC/view/target
-        java -Xmx4096M -Xms4096M -jar xcolab-view-1.0-SNAPSHOT.jar
-    ```
-0. All should be ok just head to http://localhost:18082/
-And the site will be there.
+0. Once all servers are started (no more log output), you can access the site here: http://localhost:18082/
