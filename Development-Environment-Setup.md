@@ -1,5 +1,7 @@
 # Required Software #
 
+## Java
+
 0. Install Java (JDK 8) from http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 0. Determine the Java home directory path (for JDK 8). Under Mac OS it's usually similar to `/Library/Java/JavaVirtualMachines/jdk1.8.0_91.jdk/Contents/Home`, but run `/usr/libexec/java_home` to be sure.
@@ -14,7 +16,11 @@
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_91.jdk/Contents/Home
     ```
 
+## Maven
+
 0. Install maven. On Mac OS with homebrew: `brew install mvn` or `brew install maven`
+
+## Mysql
 
 0. Install mysql. On Mac OS with homebrew:
    ```sh
