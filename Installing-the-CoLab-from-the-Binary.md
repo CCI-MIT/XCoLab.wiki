@@ -1,3 +1,5 @@
+> Note: This guide has not been updated for the current architecture yet. Please refer to Development Environment Setup, which describes the set up for Linux/MacOS.
+
 In many cases, you don't need to have a full running development environment. All you need is a running instance of the CoLab. Please follow the this guide to set such an instance up on your machine. 
 We assume that you have a working installation of Java 7 (`JAVA_HOME` most be set correctly) and MySQL 5.1 (or MariaDB) on your machine. 
 
