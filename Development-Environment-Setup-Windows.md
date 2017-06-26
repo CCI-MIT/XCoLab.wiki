@@ -1,6 +1,6 @@
 # Required Software #
 
-**Note: This guide has not been updated for the current architecture yet. Please refer to [Development Environment Setup](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup), which describes the set up for Linux/MacOS. **
+> Note: This guide has not been updated for the current architecture yet. Please refer to [Development Environment Setup](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup), which describes the set up for Linux/MacOS.
 
 ## Install Java JDK 7 ##
 * Download from http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html and install.
