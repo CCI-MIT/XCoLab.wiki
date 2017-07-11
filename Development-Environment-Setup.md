@@ -17,12 +17,6 @@ The XCoLab is written in Java. You will need Java 8 to run compile and run the p
     export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_91.jdk/Contents/Home
     ```
 
-## Maven
-
-You will need to have the build tool "maven" installed to compile the project:
-
-1. Install maven. On Mac OS you can install maven with homebrew: `brew install mvn` or `brew install maven`
-
 ## Mysql
 
 In order to run the XCoLab locally, you will need Mysql:
@@ -65,7 +59,7 @@ In order to run the XCoLab locally, you will need Mysql:
 
 0. Make sure you are in the root directory of the repository: (`cd XCOLAB_SRC`)
 
-0. Build the whole project by running `mvn package` (this downloads all dependencies, which may take a few minutes the first time).
+0. Build the whole project by running `./mvnw package` (this downloads all dependencies, which may take a few minutes the first time).
 
 0. Start the servers: `./startAll.sh` (this may take a few minutes, it will be much faster when you only restart some servers).
 
