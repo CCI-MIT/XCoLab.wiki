@@ -1,0 +1,31 @@
+## Introduction
+
+We follow the [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html) for our Java code. Here is a brief summary of the most important points:
+
+### General
+* [Spaces, not tabs](https://google.github.io/styleguide/javaguide.html#s2.3.1-whitespace-characters)
+* [No wildcard imports](https://google.github.io/styleguide/javaguide.html#s3.3.1-wildcard-imports)
+* [Column limit 100](https://google.github.io/styleguide/javaguide.html#s4.4-column-limit)
+
+### Braces
+* [Always use braces, even when optional](https://google.github.io/styleguide/javaguide.html#s4.1.1-braces-always-used)
+* [Use Egyptian brackets](https://google.github.io/styleguide/javaguide.html#s4.1.2-blocks-k-r-style)
+
+### Misc
+* [Always use `@Override`](https://google.github.io/styleguide/javaguide.html#s6.1-override-annotation)
+* [Use capital `L` in long literals](https://google.github.io/styleguide/javaguide.html#s4.8.8-numeric-literals)
+
+### [Vertical whitespace](https://google.github.io/styleguide/javaguide.html#s4.6.1-vertical-whitespace)
+* Must use one blank line between methods
+* Can use blank line(s) to group fields
+* Can use blank lines(s) to group statements
+* Note: Don't use more than two consecutive blank lines
+
+### [Horizontal whitespace](https://google.github.io/styleguide/javaguide.html#s4.6.2-horizontal-whitespace)
+* Use a space between keywords and braces
+* Use a space around binary or ternary operators
+* After `,:;` (unless it's a trailing space)
+
+## IDE settings
+
+The repository has a `.editorconfig` with indentation settings that should be supported by most IDEs. If you are using IntelliJ IDEA, the config files in the `.idea` directory should already configure the defaults correctly to adhere to the code style by default. You can reformat code in a file by pressing `cmd + alt + L`.
