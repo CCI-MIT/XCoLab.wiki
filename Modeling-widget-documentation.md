@@ -1,6 +1,5 @@
 > **Note**: This wiki page has not been updated for the new architecture
 
-Note: This documentation currently only deals with the modeling part of the proposals-portlet.
 ***
 # Frontend
 
