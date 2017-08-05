@@ -2,4 +2,4 @@ The Climate CoLab uses [ROMA](/CCI-MIT/ROMA) to give users the ability to intera
 ***
 
 The modeling functionality built into the Climate CoLab is implemented in the modeling-service, the modeling-client and the view modules.
-* [[Modeling widget|Modeling widget documentation]]: Front-end for rendering simulations and providing the plan owner with editing/simulation functionality.
+* [[Modeling widget|Modeling widget documentation]]: Front-end for rendering simulations and providing the proposal team with editing/simulation functionality.
