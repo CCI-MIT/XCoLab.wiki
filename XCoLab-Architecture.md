@@ -4,7 +4,7 @@ The Climate CoLab's web application is build using [Spring Boot](https://github.
 
 ## Database
 
-We access the underlying MySQL database using [jOOQ](https://github.com/jOOQ/jOOQ). jOOQ generates models from the database and allows us using an intuitive Java DSL to write SQL queries. Each microservice only access its own tables in the database to keep the data separate.
+We access the underlying MySQL database using [jOOQ](https://github.com/jOOQ/jOOQ). jOOQ generates models from the database and allows us to use an intuitive Java DSL to write SQL queries. Each microservice only accesses its own tables in the database to keep the data separate.
 
 ## Get Started
 
