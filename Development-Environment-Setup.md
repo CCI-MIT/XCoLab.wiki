@@ -35,13 +35,11 @@ In order to run the XCoLab locally, you will need Mysql:
 
 # Setup for Development #
 
-0. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Lets call the directory to which the repository was downloaded `XCOLAB_SRC`.
+0. Clone XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Lets call the directory to which the repository was downloaded `SRC`.
 
-0. Create a file in your home directory with the name .xcolab.application.properties
-
-0. Copy file `XCOLAB_SRC/microservices/services/src/main/resources/application.properties` to `~/.xcolab.application.properties` and edit it to match your local configuration for mysql and your (fake) smtp server
+0. Copy the file `SRC/conf/application.properties` to `~/.xcolab.application.properties` and edit it to match your local configuration for mysql and your (fake) smtp server
     ```
-    cp XCOLAB_SRC/microservices/services/src/main/resources/application.properties ~/.xcolab.application.properties
+    cp SRC/conf/application.properties ~/.xcolab.application.properties
     ```
 
 0. Create a database that uses "utf8mb4 collation" encoding and specify a user & password:
@@ -52,17 +50,18 @@ In order to run the XCoLab locally, you will need Mysql:
         COLLATE utf8mb4_unicode_ci;
      ```
 
-0. Import newest database dump (ask Patrick for it):
+0. Configure your database schema and initial data. You can use our database starter to get started with a new XCoLab instance:
     ```
-    cat dump.sql.bz2 | bunzip2 | mysql -u liferay -p xcolab 
+    cat SRC/db/starter/xcolab-schema.sql | mysql -u xcolab_user -p xcolab
+    cat SRC/db/starter/xcolab-data.sql | mysql -u xcolab_user -p xcolab
     ```
 
-0. Make sure you are in the root directory of the repository: (`cd XCOLAB_SRC`)
+0. Make sure you are in the root directory of the repository: (`cd SRC`)
 
 0. Build the whole project by running `./mvnw package` (this downloads all dependencies, which may take a few minutes the first time).
 
 0. Start the servers: `./startAll.sh` (this may take a few minutes, it will be much faster when you only restart some servers).
 
-0. You can follow all the logs with this utility script: `./tailAll.sh`
+0. You can follow all the logs at once with this utility script: `./tailAll.sh`
 
 0. Once all servers are started (no more log output), you can access the site here: http://localhost:18082/
