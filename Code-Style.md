@@ -29,3 +29,34 @@ We follow the [Google Java Style Guide](https://google.github.io/styleguide/java
 ## IDE settings
 
 The repository has a `.editorconfig` with indentation settings that should be supported by most IDEs. If you are using IntelliJ IDEA, the config files in the `.idea` directory should already configure the defaults correctly to adhere to the code style by default. You can reformat code in a file by pressing `cmd + alt + L`.
+
+## Conventions
+
+There are also a few coding conventions to ensure predictability.
+
+### Method parameter order for handler methods
+
+A handler method inside a [Spring MVC controller](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-controller) should follow the following order for parameters. Parameters that are not required should be skipped and additional parameters can be added at the end.
+
+```java
+@GetMapping("/contests/{contestYear}/{contestUrlName}")
+public String showContestProposals(
+        // start with servlet and mvc objects injected by Spring MVC
+        HttpServletRequest request,
+        HttpServletResponse response,
+        Model model,
+        // continue with objects injected via custom resolvers
+        Member loggedInMember,
+        ProposalContext proposalContext,
+        // followed by path variables and request parameters
+        @PathVariable String contestYear,
+        @PathVariable String contestUrlName,
+        @RequestParam(required = false) long phaseId,
+        // lastly, add model attributes and the binding result
+        @Valid SortFilterPage sortFilterPage,
+        BindingResult bindingResult) {
+
+    // controller code
+    return "viewName";
+}
+```
