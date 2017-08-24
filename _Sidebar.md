@@ -5,6 +5,7 @@
    * [[Working with IntelliJ IDEA]]
 * **Architecture**
    * [[Overview|XCoLab Architecture]]
+   * [[Working with stylesheets]]
 * **Contributing**
    * [[Common Pitfalls]]
    * [[Code Style]]
