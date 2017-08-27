@@ -6,6 +6,7 @@
 * **Architecture**
    * [[Overview|XCoLab Architecture]]
    * [[Working with stylesheets]]
+   * [[Working with microservices]]
 * **Contributing**
    * [[Common Pitfalls]]
    * [[Code Style]]
