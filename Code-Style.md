@@ -26,6 +26,22 @@ We follow the [Google Java Style Guide](https://google.github.io/styleguide/java
 * Use a space around binary or ternary operators
 * After `,:;` (unless it's a trailing space)
 
+### Additional rules
+
+Only include fields and methods that are necessary. Each class should be structured the following way:
+1. logger (`private static final Logger _log`)
+2. private constants (`private static final`)
+3. public constants (`public static final`)
+4. fields (in _some_ logical order/grouping)
+6. all constructor(s)
+7. getters/setters/overrides/other methods
+    * in _some_ logical order
+    * keep getters and setters together
+    * keep related methods together
+    * keep private helper methods close to the method(s) that use it (preferably below)
+    * overloads should never be split
+8. `equals`, `hashCode`, `toString` methods
+
 ## IDE settings
 
 The repository has a `.editorconfig` with indentation settings that should be supported by most IDEs. If you are using IntelliJ IDEA, the config files in the `.idea` directory should already configure the defaults correctly to adhere to the code style by default. You can reformat code in a file by pressing `cmd + alt + L`.
