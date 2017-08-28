@@ -22,7 +22,7 @@ We follow the [Google Java Style Guide](https://google.github.io/styleguide/java
 * Note: Don't use more than two consecutive blank lines
 
 ### [Horizontal whitespace](https://google.github.io/styleguide/javaguide.html#s4.6.2-horizontal-whitespace)
-* Use a space between keywords and braces
+* Use a space between keywords and braces and before opening braces
 * Use a space around binary or ternary operators
 * After `,:;` (unless it's a trailing space)
 
