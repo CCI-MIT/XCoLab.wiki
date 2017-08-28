@@ -25,6 +25,21 @@ In order to create a new entity and expose it to the clients, several steps must
     * create RestResource for the POJO
     * use query language to create methods that consume certain endpoints
 
-### Database changes
+## Adding a field to an existing entity
+
+If you add a new field to an existing entity, it's a bit easier.
+
+Note: You can also optionally extend the DAO, controller and client to allow searching by the new field. 
+
+### In the microservice
+1. Create the field in your local database
+2. Run ./mvnw compile to update the jOOQ model classes
+3. Edit the DAO to include the new field (update, create)
+
+### In the client
+1. Add new field to POJO
+
+## Database changes
 
 To make sure your database changes are executed in our CI builds and on our productions servers, make sure you modify the xcolab-schema.sql file accordingly and include a migration script in sql/deployments
+
