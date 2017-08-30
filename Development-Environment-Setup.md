@@ -39,8 +39,8 @@ In order to run the XCoLab locally, you will need to install MySQL. If you're on
 
 4. Configure your database schema and initial data. You can use our database starter to get started with a new XCoLab instance:
     ```
-    cat SRC/db/starter/xcolab-schema.sql | mysql -u xcolab_user -p xcolab
-    cat SRC/db/starter/xcolab-data.sql | mysql -u xcolab_user -p xcolab
+    cat SRC/sql/starter/xcolab-schema.sql | mysql -u root -p xcolab
+    cat SRC/sql/starter/xcolab-data.sql | mysql -u root -p xcolab
     ```
 
 # Running a build and starting the servers #
