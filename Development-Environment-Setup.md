@@ -25,22 +25,22 @@ In order to run the XCoLab locally, you will need to install MySQL. If you're on
 
 # Setup for Development #
 
-1. Clone the XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab. Lets call the directory to which the repository was downloaded `SRC`.
+1. Clone the XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab.
 
 2. Create a database that uses "utf8mb4 collation" encoding and specify a user & password:
     ```sh
     mysql -u root -p -e 'CREATE DATABASE xcolab CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;'
      ```
 
-3. Copy the file `SRC/conf/application.properties` to `~/.xcolab.application.properties` and edit it to match your local configuration for mysql:
+3. Copy the file `conf/application.properties` to `~/.xcolab.application.properties` and edit it to match your local configuration for mysql:
     ```
-    cp SRC/conf/application.properties ~/.xcolab.application.properties
+    cp conf/application.properties ~/.xcolab.application.properties
     ```
 
-4. Configure your database schema and initial data. You can use our database starter to get started with a new XCoLab instance:
+4. Configure your database schema and initial data. You can use our database starter scripts to get started with a new XCoLab instance:
     ```
-    cat SRC/sql/starter/xcolab-schema.sql | mysql -u root -p xcolab
-    cat SRC/sql/starter/xcolab-data.sql | mysql -u root -p xcolab
+    cat sql/starter/xcolab-schema.sql | mysql -u root -p xcolab
+    cat sql/starter/xcolab-data.sql | mysql -u root -p xcolab
     ```
 
 # Running a build and starting the servers #
