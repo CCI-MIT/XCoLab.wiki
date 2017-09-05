@@ -4,7 +4,7 @@ When developing, you should create a new branch from the `develop` branch (don't
 
 ## Naming
 
-* Use branch prefixes to specify what type of change you are working on, e.g. `bugfix/`, `feature/`, or `refactoring`.
+* Use branch prefixes to specify what type of change you are working on, e.g. `bugfix/`, `feature/`, or `refactoring/`.
 * If working on a Jira issues, make sure you use the issue code in the branch, e.g. COLAB-1234.
 * Use a short description of what you are doing in the branch name
 
