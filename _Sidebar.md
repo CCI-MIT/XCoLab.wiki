@@ -10,3 +10,4 @@
 * **Contributing**
    * [[Common Pitfalls]]
    * [[Code Style]]
+   * [[Git Workflow]]
