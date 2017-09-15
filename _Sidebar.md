@@ -8,6 +8,7 @@
    * [[Working with stylesheets]]
    * [[Working with microservices]]
 * **Contributing**
-   * [[Common Pitfalls]]
    * [[Code Style]]
    * [[Git Workflow]]
+* **Help**
+   * [[Common Pitfalls]]
