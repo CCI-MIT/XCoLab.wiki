@@ -16,7 +16,7 @@ In order to run the XCoLab locally, you will need to install MySQL. If you're on
 
 2. Make sure MySQL is running
    ```sh
-   # Install the brew services untility
+   # Install the brew services utility
    brew tap homebrew/services
 
    # now you can start/stop/restart mysql easily (persists across restarts)
