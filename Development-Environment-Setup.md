@@ -47,16 +47,22 @@ In order to run the XCoLab locally, you will need to install MySQL. If you're on
 
 ## Using the command line
 
+> Note: our preferred way of working with the xCoLab is through an IDE, see the next section for more information.
+
 1. You can build all artifacts by running `./mvnw package` from the root directory of the repository.
 
-2. You can start all servers by running `./startAll.sh` in the root directory.
+2. You can find some utility scripts in the `scripts/run` folder. Make sure you run the scripts directly in that folder (`cd scripts/run`).
+
+3. After compiling from source, you can copy the binaries from the various modules into a single folder by running `./copyBinaries.sh`.
+
+2. You can then start all servers by running `./startAll.sh` in the root directory.
     > Note: starting all servers will take a few minutes, but restarting only some of them will be much faster.
 
 3. You can follow the progress by tailing all logs at once with this utility script: `./tailAll.sh`
 
 4. Once all servers are started (no more log output), you can access the site here: http://localhost:18082/
 
-## Using an IDE
+## Using an IDE (preferred)
 
 Instead of building and running the servers from the command line, we recommend you use an IDE. We use IntelliJ IDEA, so here's a guide how to work with it:
 * [[Working with IntelliJ IDEA]]
