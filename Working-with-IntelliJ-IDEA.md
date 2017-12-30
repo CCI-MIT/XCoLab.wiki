@@ -23,6 +23,6 @@ Once you make changes to the view layer or a specific service, you only need to 
 
 ## Recompiling sass changes
 
-If you made some changes to the stylesheets (`*.scss`), you need to recompile them before restarting the view. You can do that by running maven build of the view (`./mvnw compile -am -pl view`) or by watching the sass files (`cd view`; `mvn sass:watch`). The updated stylesheets will be used once you restart the view.
+If you made some changes to the stylesheets (`*.scss`), you need to recompile them before restarting the view. You can do that by running maven build of the view (`./mvnw compile -am -pl view`) or by watching the sass files (`cd view`; `gulp watch` with gulp-cli installed). The updated stylesheets will be used once you restart the view.
 
 See [[Working with stylesheets]] for details.
