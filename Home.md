@@ -5,6 +5,6 @@ Here, you find useful information and resources regarding the development of the
 Get started with:
 * [Development Environment Setup](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup)
 
-In case you'd like to only install the CoLab - without configuring your development environment, you can just run the `INSTALL.sh` script.
+In case you'd like to only install the CoLab without configuring your development environment, you can follow the quick start guide in `README.md`.
 
 Documentation about the modeling client for [ROMA](https://github.com/CCI-MIT/ROMA) that is built into the XColab is available [[here|Modeling-Overview]].
