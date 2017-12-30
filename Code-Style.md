@@ -29,7 +29,7 @@ We follow the [Google Java Style Guide](https://google.github.io/styleguide/java
 ### Additional rules
 
 Only include fields and methods that are necessary. Each class should be structured the following way:
-1. logger (`private static final Logger _log`)
+1. logger (`private static final Logger log`)
 2. private constants (`private static final`)
 3. public constants (`public static final`)
 4. fields (in _some_ logical order/grouping)
@@ -49,6 +49,10 @@ The repository has a `.editorconfig` with indentation settings that should be su
 ## Conventions
 
 There are also a few coding conventions to ensure predictability.
+
+### Method names for DAOs and clients
+
+Methods that retrieve an object are generally prefixed with `get`. Do not include parameters names in the method name, unless the type of a parameter is ambiguous and a different name is necessary to distinguish two overloaded methods (e.g. `getByProposalId(long)` and `getByContestId(long)`).
 
 ### Method parameter order for handler methods
 
