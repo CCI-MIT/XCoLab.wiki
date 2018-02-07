@@ -21,14 +21,34 @@ As long as you don't close the terminal or cancel it, your stylesheets will be c
 
 # Structure
 
-The stylesheets are organized into scss partials in the `view/src/main/resources/static/sass` folder. There is one `main.scss` file for each theme in the `themes` folder, each of which will be compiled to a single `main.css` stylesheet (located in the `view/src/main/resources/dist` folder).
+Our style rules can be split into 3 logical parts:
+1. Rules taken from Bootstrap, customized via [Bootstrap's variables](https://getbootstrap.com/docs/4.0/getting-started/theming/)
+2. Extensions of Bootstrap components with our own style rules
+3. Fully custom components and rules
+
+All our stylesheets can be found in the `view/src/main/resources/static/sass` folder and are written in SCSS.
+
+## 1. Basic Bootstrap
+
+We import all the components that we need in the `bootstrap/_bootstrap-custom.scss` file. This file imports our `bootstrap/_custom-variables.scss`file, which overrides some of Bootstrap's provided variables to customize the look and feel to match out themes.
+
+## 2. Extended Bootstrap
+
+When we extend a bootstrap component, we do so in a file named after the component in the `bootstrap/custom` folder. Extending may include adding a new variant (e.g. the `cb-bg-noise` utility class that adds a noisy background image), customize the structure of existing components (e.g. the navbar), or adding a new element inside a component (e.g. the `cb-btn__image`, which allows using image icons inside buttons).
+
+Any new CSS class we create for this purpose bears the prefix `cb-`(**c**ustom **b**ootstrap), but aside from that follows bootstrap's naming convention.
+
+## 3. Custom components and rules
 
 The partials are split into several folders:
 ```bash
 base       # contains some page-wide defaults
 components # contains custom components
 pages      # contains misc styles for certain pages
-themes     # contains override variable files for each theme
 ```
 
-If you create a new partial, make sure you include it in the `_components.scss` partial, as it won't be included in the final stylesheet otherwise.
+If you create a new partial, make sure you import it in the partial with the same names as the folder, as it won't be included in the final stylesheet otherwise.
+
+## Variables
+
+All theming is done via variables that are defined in the `variables` folder. The base variables are in the `_t-base.scss` file. All variables have the `!default` flag, allowing them to be overridden from other theme files.
