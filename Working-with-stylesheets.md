@@ -42,12 +42,19 @@ Any new CSS class we create for this purpose bears the prefix `cb-`(**c**ustom *
 
 The partials are split into several folders:
 ```bash
-base       # contains some page-wide defaults
-components # contains custom components
-pages      # contains misc styles for certain pages
+base       # contains some page-wide defaults, no class selectors!
+layout     # contains basic layout rules, `l-` class prefix
+components # contains custom components, `c-` class prefix
+pages      # contains page-specific rules, `p-` class prefix
 ```
 
 If you create a new partial, make sure you import it in the partial with the same names as the folder, as it won't be included in the final stylesheet otherwise.
+
+### Naming conventions
+
+For our custom components, we follow a naming convention inspired by [BEM (Block, Element, Modifier)](https://en.bem.info/methodology/key-concepts/). Most our rules are in the form of components located in the `partials/components` folder. The classes within components follow the naming convention `c-ComponentName__elementName--modifier`.
+
+Layout and page rules also follow a similar naming pattern. Page-specific classes are of the format `p-PageName__elementName--variant` and layouts are of the format `l-LayoutComponent__element--variant`.
 
 ## Variables
 
