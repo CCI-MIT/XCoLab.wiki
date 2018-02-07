@@ -2,7 +2,7 @@
 
 We use [Sass](http://sass-lang.com/) (or rather SCSS, a sassy superset of CSS) to write our CSS rules. All SCSS stylesheets are compiled to plain CSS in the maven build cycle using [gulp](https://gulpjs.com/) through the [frontend-maven-plugin](https://github.com/eirslett/frontend-maven-plugin).
 
-We also use [Bootstrap 3](https://getbootstrap.com/docs/3.3/) to provide us with some basic components, which we customize for our themes.
+We also use [Bootstrap 4](https://getbootstrap.com/docs/4.0/) to provide us with some basic components, which we customize for our themes.
 
 # Compiling the stylesheets
 
@@ -12,7 +12,7 @@ The stylesheets are automatically compiled when you run a maven build of the vie
 
 ## On the fly
 
-If you are working in the IDE, it's tedious and slow to always have to run separate maven builds. While developing, you will likely want to watch the files and have them compile automatically. You can do so using gulp (make sure you've installed the gulp-cli in your machine):
+It's tedious and slow to always have to run separate maven builds. While developing, you will likely want to watch the files and have them compile automatically. You can do so using gulp (make sure you've installed the gulp-cli in your machine) in the `view` directory:
 ```bash
 gulp watch
 ```
