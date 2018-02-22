@@ -14,6 +14,9 @@ We follow the [Google Java Style Guide](https://google.github.io/styleguide/java
 ### Misc
 * [Always use `@Override`](https://google.github.io/styleguide/javaguide.html#s6.1-override-annotation)
 * [Use capital `L` in long literals](https://google.github.io/styleguide/javaguide.html#s4.8.8-numeric-literals)
+* Pay attention to the correct [order of modifiers](https://google.github.io/styleguide/javaguide.html#s4.8.7-modifiers):
+
+  ```public protected private abstract default static final transient volatile synchronized```
 
 ### [Vertical whitespace](https://google.github.io/styleguide/javaguide.html#s4.6.1-vertical-whitespace)
 * Must use one blank line between methods
