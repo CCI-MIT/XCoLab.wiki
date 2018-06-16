@@ -5,6 +5,7 @@
    * [[Working with IntelliJ IDEA]]
 * **Architecture**
    * [[Overview|XCoLab Architecture]]
+   * [[FAQ for Contributors]]
    * [[Working with stylesheets]]
    * [[Working with microservices]]
 * **Contributing**
