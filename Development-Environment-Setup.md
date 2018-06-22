@@ -42,6 +42,7 @@ In order to run the XCoLab locally, you will need to install MySQL. If you're on
     cat sql/starter/xcolab-schema.sql | mysql -u root -p xcolab
     cat sql/starter/xcolab-data.sql | mysql -u root -p xcolab
     ```
+**Note:** If you get an `'ErrorCode: 1067. Invalid default value for <timestamp field>'` when creating the database schema, refer to the [Common Pitfalls](https://github.com/CCI-MIT/XCoLab/wiki/Common-Pitfalls) section.
 
 # Running a build and starting the servers #
 
