@@ -22,6 +22,7 @@ In order to run the XCoLab locally, you will need to install MySQL. If you're on
    # now you can start/stop/restart mysql easily (persists across restarts)
    brew services start mysql
    ```
+If you are running Linux or Mac, make sure that you can connect to the database using your current user without superuser privileges (without using `sudo`).
 
 # Setup for Development #
 
