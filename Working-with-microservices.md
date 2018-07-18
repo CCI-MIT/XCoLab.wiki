@@ -83,3 +83,8 @@ Note: You can also optionally extend the DAO, controller and client to allow sea
 
 To make sure your database changes are executed in our CI builds and on our productions servers, make sure you modify the xcolab-schema.sql file accordingly and include a migration script in sql/deployments
 
+# Security concerns
+
+When creating new entities or adding fields, you probably will need to implement some sort of access control over them. This key concept here is that in a production environment, access to the microservices is restricted to each other so that the end user is only allowed to access the view. Therefor, access control should be done by the view (using clients such as the _members_ one to call other services).
+
+This way, non-view microservices can be developed in a CRUD fashion, allowing for the same endpoint to serve multiple purposes.
