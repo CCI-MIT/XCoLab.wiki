@@ -12,3 +12,12 @@ To enable it, set the ConfigurationAttribute IS_I18N_ACTIVE to true (or set it t
 
 Many of the XCoLab configuration parameters are stored in the database table xcolab_ConfigurationAttribute. This table has a "name" field which matches the name of the attribute, and "numericValue", "stringValue" and "realValue" fields to hold the value of the parameter, depending on its data type.
 
+If an attribute is not present in this table, it will use the default value. For i18n, this is the case by default, so to enable it the first time you can execute the following SQL sentence:
+
+`INSERT INTO xcolab_ConfigurationAttribute (name, additionalId, stringValue) VALUES ('IS_I18N_ACTIVE', 0, 'true');`
+
+Once the register exists, you can deactivate it again either by deleting the register or toggling the boolean value as in:
+
+`UPDATE xcolab_ConfigurationAttribute SET stringValue='false' WHERE name='IS_I18N_ACTIVE';`
+
+For the change to take effect, it is necessary to restart the service.
