@@ -6,10 +6,10 @@
 * **Architecture**
    * [[Overview|XCoLab Architecture]]
    * [[FAQ for Contributors]]
-   * Guides:
-       * [[Working with stylesheets]]
-       * [[Working with microservices]]
-       * [[Working with i18n]]
+* **Guides**
+   * [[Working with stylesheets]]
+   * [[Working with microservices]]
+   * [[Working with i18n]]
 * **Contributing**
    * [[Code Style]]
    * [[Git Workflow]]
