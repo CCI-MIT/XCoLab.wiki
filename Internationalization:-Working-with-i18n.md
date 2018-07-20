@@ -21,3 +21,13 @@ Once the register exists, you can deactivate it again either by deleting the reg
 `UPDATE xcolab_ConfigurationAttribute SET stringValue='false' WHERE name='IS_I18N_ACTIVE';`
 
 For the change to take effect, it is necessary to restart the service.
+
+# Determining the user's preferred language
+
+The user's language is determined as follows:
+
+  1. If a member is logged in, this member's preferred locale is used. 
+  2. If there is a preferred locale set in the browser's session, it is used.
+  3. Otherwise, the default locale (en_US) is used.
+
+A visitor can change this preference by using either the language dropdown in the menu bar on the top of the screen, or in the footer. This automatically stores the new preference in the browser's session and, if they are logged in, in their profile.
