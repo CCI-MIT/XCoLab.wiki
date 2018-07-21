@@ -15,3 +15,4 @@
    * [[Git Workflow]]
 * **Help**
    * [[Common Pitfalls]]
+   * [[FAQ for Contributors]]
