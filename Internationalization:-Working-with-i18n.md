@@ -72,8 +72,14 @@ And every translation file has the equivalent definition in the corresponding la
 
  `message.reply.button = Responder`
 
+##  Placeholder substitution in resource bundle strings
 
+Sometimes the message to be displayed requires content that is only available at runtime. For such cases, the "properties" files support variable substitution through positional arguments. They can be defined with curly brackets surrounding the argument position, counting from 0. For instance:
 
+`message.from.message=Message from {0} to {1}`
+
+The arguments can be passed from the view using the same helper, with the `arguments` and `argumentSeparator` attributes:
+`<spring:message code="message.from.message" arguments="${currentMessageBean.from.displayName},${currentMessageBean.to.get(0).displayName}" argumentSeparator=","/>`
 
 
 
