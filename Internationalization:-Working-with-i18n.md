@@ -31,3 +31,49 @@ The user's language is determined as follows:
   3. Otherwise, the default locale (en_US) is used.
 
 A visitor can change this preference by using either the language dropdown in the menu bar on the top of the screen, or in the footer. This automatically stores the new preference in the browser's session and, if they are logged in, in their profile.
+
+# Adding new translations
+
+There are several places that contain translations.
+
+## Translation files for platform messages
+
+Most translations are contained in so-called properties files, which are key-value pairs of the format key=value. You can find all the i18n files in the [i18n folder](../../tree/master/view/src/main/resources/i18n). There is one letter for each language, identified by its 2 letter ISO 639-1 code.
+
+## Translations of database configuration elements
+
+There are also some translations of system elements. Currently, these have to be done directly in the database tables, as they are usually basic configuration elements.
+
+## Translations of admin-generated content
+
+Some admin content, such as contests, can have translations configured through the editing tools in the platform. For contests, just go to the translations tab and translate the English title and descriptions into the desired languages.
+
+# Displaying and translating platform messages
+
+To support internationalization, messages that are shown to the user should not be hard-coded. They must have the possibility to be automatically translated to other languages, so a placeholder for the message is required. The Spring Framework JSP Tag Library offers such a placeholder through its `message` JSP tag, documented [here](https://docs.spring.io/spring/docs/4.0.1.RELEASE/spring-framework-reference/htmlsingle/#spring.tld.message).
+
+As an example, let's suppose we want to display the text of a 'reply' button. If the application was only in English, the code would be similar to the following:
+
+` <button type="button" class="btn btn-primary">`<br/>
+    `    Reply`<br/>
+ `</button>`
+
+However, this button always displays the text 'Reply' in English, even if the instance is configured in another language. Using the `message` helper tag, the correct code would be:
+
+` <button type="button" class="btn btn-primary">`<br/>
+    `<spring:message code="message.reply.button"/>`<br/>
+ `</button>`
+
+It is necessary to define the key-value pair for the specific "message.reply.button" key in the "message.properties" file. The keys use namespacing, so the first word of the key can be used to identify its definition file. In our example, the file "message.properties" contains:
+
+ `message.reply.button = Reply`
+
+And every translation file has the equivalent definition in the corresponding language, like in "message_es.properties":
+
+ `message.reply.button = Responder`
+
+
+
+
+
+
