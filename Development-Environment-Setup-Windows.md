@@ -28,9 +28,13 @@
         COLLATE utf8mb4_unicode_ci;
      ```
 
-0. Configure your database schema and initial data. You can use our database starter to get started with a new XCoLab instance:
+0. Compile the sources to create the database schema. From the root directory, run:
     ```
-    mysql -u xcolab_user -p xcolab < SRC/db/starter/xcolab-schema.sql
+    ./mvnw.cmd compile
+    ```
+
+0. Populate the database with initial data. You can use our database starter to get started with a new XCoLab instance:
+    ```
     mysql -u xcolab_user -p xcolab < SRC/db/starter/xcolab-data.sql
     ```
     > Note: if you see errors about the date format, go to control panel -> region & language -> change to a U.S. type format.
