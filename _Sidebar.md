@@ -15,3 +15,4 @@
 * **Help**
    * [[Common Pitfalls]]
    * [[FAQ for Contributors]]
+* **[[Credits]]**
