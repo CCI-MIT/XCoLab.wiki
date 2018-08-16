@@ -7,5 +7,6 @@
 ## Browserstack
 
 We use browserstack for cross-browser testing to ensure the xCoLab looks good across all supported browsers and devices:
-[![[(/images/sponsors/browserstack.png | width = 256px]](https://www.browserstack.com/)
+
+[[[/images/sponsors/browserstack.png | height = 50px]]](https://www.browserstack.com/)
 
