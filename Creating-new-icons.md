@@ -34,7 +34,7 @@ Our icons are generally drawn on a 512 by 512 grid. All SVGs should have a `view
 
 You can use this template as a reference:
 
-[[/images/pages/creating-new-icons/icon-template.png|Icon template]]
+[[/images/pages/creating-new-icons/icon-template.png | width = 256px]]
 
 * Green is the safe zone, where the main body of the icon should be.
 * Yellow can be used if needed, but should only be used for protruding elements.
