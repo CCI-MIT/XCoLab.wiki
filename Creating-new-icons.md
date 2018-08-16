@@ -26,9 +26,17 @@ If the SVG format is not appropriate for some reason, JPEG or PNG images can be 
 
 # Guidelines
 
+To keep a unified look and feel and keep everything snappy, there are a few guidelines to keep in mind while designing icons.
+
 ## Dimensions
 
 Our icons are generally drawn on a 512 by 512 grid. All SVGs should have a `viewBox="0 0 512 512"` attribute on the root element.
+You can use this template as a reference:
+[[/images/pages/creating-new-icons/icon-template.png|Icon template]]
+
+* Green is the safe zone, where the main body of the icon should be.
+* Yellow can be used if needed, but should only be used for protruding elements.
+* Red is off limits. It should not be touched by the icons. This is the space an icon with a background color would fill out (e.g. social media icons).
 
 ## Optimization
 
