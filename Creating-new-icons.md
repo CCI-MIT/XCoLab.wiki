@@ -38,7 +38,7 @@ You can use this template as a reference:
 
 * Green is the safe zone, where the main body of the icon should be.
 * Yellow can be used if needed, but should only be used for protruding elements.
-* Red is off limits. It should not be touched by the icons.
+* Red should not be touched by most icons, but can sometimes be used by elements protruding on only one side, e.g. the "plus" on an add user icon.
 
 ## Optimization
 
