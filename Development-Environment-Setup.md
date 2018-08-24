@@ -4,17 +4,23 @@
 
 The XCoLab is written in Java. You will need to install JDK 8 if you don't already have it, you can get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-## Mysql
-
+## MySQL
 In order to run the XCoLab locally, you will need to install MySQL. If you're on macOS with homebrew, see below for instructions, otherwise see [MySQL's getting started guide](https://dev.mysql.com/doc/mysql-getting-started/en/). 
 
 1. Install MySQL
    ```sh
    brew install mysql
+   ```
+   1.1 Check version
+   ```sh
+   ### MySQL >= 8.0
+   mysqld --initialize-insecure --user=`whoami` --datadir=/usr/local/var/mysql --tmpdir=/tmp
+
+   ### MySQL >= 5.6 && < 8
    mysql_install_db --verbose --user=`whoami` --basedir="$(brew --prefix mysql)" --datadir=/usr/local/var/mysql --tmpdir=/tmp
    ```
 
-2. Make sure MySQL is running
+3. Make sure MySQL is running
    ```sh
    # Install the brew services utility
    brew tap homebrew/services
@@ -28,14 +34,14 @@ If you are running Linux or Mac, make sure that you can connect to the database 
 
 1. Clone the XCoLab GitHub repository: https://github.com/CCI-MIT/XCoLab.
 
-2. Create a database that uses "utf8mb4 collation" encoding and specify a user & password:
+2. Create a database that uses "utf8mb4 collation" encoding and specify a user:
     ```sh
-    mysql -u root -p -e 'CREATE DATABASE xcolab CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;'
+    mysql -u root -e 'CREATE DATABASE xcolab CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;'
      ```
 
-3. Copy the file `conf/application.properties` to `~/.xcolab.application.properties` and edit it to match your local configuration for mysql:
+3. Copy the file `conf/sample-application.properties ~/.xcolab.application.properties` and edit it to match your local configuration for mysql:
     ```
-    cp conf/application.properties ~/.xcolab.application.properties
+    cp conf/sample-application.properties ~/.xcolab.application.properties
     ```
 
 4. Compile the sources. This will also build the database schema. From the project root directory, run:
@@ -45,7 +51,7 @@ If you are running Linux or Mac, make sure that you can connect to the database 
 
 5. Populate the database with initial data. You can use our database starter scripts to get started with a new XCoLab instance:
     ```
-    cat sql/starter/xcolab-data.sql | mysql -u root -p xcolab
+    cat sql/starter/xcolab-data.sql | mysql -u root
     ```
 **Note:** If you get an `'ErrorCode: 1067. Invalid default value for <timestamp field>'` when creating the database schema, refer to the [Common Pitfalls](https://github.com/CCI-MIT/XCoLab/wiki/Common-Pitfalls) section.
 
