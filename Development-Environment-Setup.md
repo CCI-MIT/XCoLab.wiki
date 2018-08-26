@@ -51,7 +51,7 @@ If you are running Linux or Mac, make sure that you can connect to the database 
 
 5. Populate the database with initial data. You can use our database starter scripts to get started with a new XCoLab instance:
     ```
-    cat sql/starter/xcolab-data.sql | mysql -u root
+    cat sql/starter/xcolab-data.sql | mysql -u root xcolab
     ```
 **Note:** If you get an `'ErrorCode: 1067. Invalid default value for <timestamp field>'` when creating the database schema, refer to the [Common Pitfalls](https://github.com/CCI-MIT/XCoLab/wiki/Common-Pitfalls) section.
 
