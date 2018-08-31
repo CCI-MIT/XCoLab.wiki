@@ -8,6 +8,7 @@
 * **Guides**
    * [[Working with stylesheets]]
    * [[Working with microservices]]
+   * [[Working with the database]]
    * [[Creating new icons]]
    * [[Internationalization: Working with i18n]]
 * **Contributing**
