@@ -22,6 +22,8 @@ In order to create a new entity and expose it to the clients, several steps must
 3. Run ./mvnw compile to generate jOOQ model classes from the database schema
 4. Create DAO for the new entity, e.g. `ContestDao`
 5. Create API endpoints to expose desired functionality, e.g. `ContestController`
+    * @RestController marks the class as a controller in spring
+    * With @Request/Post/Put/GetMapping(<path>) annoted methods are API endpoints with these URLs
 
 ### In the client
 1. Create POJO (and/or DTO), e.g. `ContestDto`
@@ -31,7 +33,11 @@ In order to create a new entity and expose it to the clients, several steps must
     * create new entry for the resource in the client's ResourceEnum (e.g. `ContestResource`)
     * create RestResource for the POJO using the ResourceEnum (e.g. `private final RestResource1<ContestDto, Long> contestResource = new RestResource1<>(ContestResource.CONTEST, ContestDto.TYPES);`
     * use query API to create methods that consume certain endpoints
-
+        * create() - POST
+        * update() - PUT
+        * get/list() - GET
+        * delete() - DELETE
+ 
 #### Example queries
 
 #### Retrieve one element
