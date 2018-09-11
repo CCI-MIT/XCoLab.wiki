@@ -23,7 +23,8 @@ In order to create a new entity and expose it to the clients, several steps must
 4. Create DAO for the new entity, e.g. `ContestDao`
 5. Create API endpoints to expose desired functionality, e.g. `ContestController`
     * @RestController marks the class as a controller in spring
-    * With @Request/Post/Put/GetMapping(<path>) annoted methods are API endpoints with these URLs
+    * With @Request/Post/Put/GetMapping(<path>) annotated methods are API endpoints with these URLs
+    * @PathVariable, @RequestParam, @RequestBody must be used to retrieve the parameters sent by the client's request
 
 ### In the client
 1. Create POJO (and/or DTO), e.g. `ContestDto`
@@ -83,7 +84,7 @@ Note: You can also optionally extend the DAO, controller and client to allow sea
 3. Edit the DAO to include the new field (update, create)
 
 ### In the client
-1. Add new field to POJO
+1. Add a new field to POJO
 
 ## Database changes
 
@@ -91,6 +92,6 @@ To make sure your database changes are executed in our CI builds and on our prod
 
 # Security concerns
 
-When creating new entities or adding fields, you probably will need to implement some sort of access control over them. This key concept here is that in a production environment, access to the microservices is restricted to each other so that the end user is only allowed to access the view. Therefor, access control should be done by the view (using clients such as the _members_ one to call other services).
+When creating new entities or adding fields, you probably will need to implement some sort of access control over them. This key concept here is that in a production environment, access to the microservices is restricted to each other so that the end user is only allowed to access the view. Therefore, access control should be done by the view (using clients such as the _members_ one to call other services).
 
 This way, non-view microservices can be developed in a CRUD fashion, allowing for the same endpoint to serve multiple purposes.
