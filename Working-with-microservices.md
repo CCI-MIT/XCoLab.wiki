@@ -22,9 +22,9 @@ In order to create a new entity and expose it to the clients, several steps must
 3. Run ./mvnw compile to generate jOOQ model classes from the database schema
 4. Create DAO for the new entity, e.g. `ContestDao`
 5. Create API endpoints to expose desired functionality, e.g. `ContestController`
-    * @RestController marks the class as a controller in spring
-    * With @Request/Post/Put/GetMapping(<path>) annotated methods are API endpoints with these URLs
-    * @PathVariable, @RequestParam, @RequestBody must be used to retrieve the parameters sent by the client's request
+    * `@RestController` marks the class as a controller in Spring
+    * With `@Request/Post/Put/GetMapping(<path>)` annotated methods are API endpoints with these URLs
+    * `@PathVariable`, `@RequestParam`, `@RequestBody` must be used to retrieve the parameters sent by the client's request
 
 ### In the client
 1. Create POJO (and/or DTO), e.g. `ContestDto`
@@ -34,10 +34,10 @@ In order to create a new entity and expose it to the clients, several steps must
     * create new entry for the resource in the client's ResourceEnum (e.g. `ContestResource`)
     * create RestResource for the POJO using the ResourceEnum (e.g. `private final RestResource1<ContestDto, Long> contestResource = new RestResource1<>(ContestResource.CONTEST, ContestDto.TYPES);`
     * use query API to create methods that consume certain endpoints
-        * create() - POST
-        * update() - PUT
-        * get/list() - GET
-        * delete() - DELETE
+        * `create()` - POST
+        * `update()` - PUT
+        * `get/list()` - GET
+        * `delete()` - DELETE
  
 #### Example queries
 
@@ -51,7 +51,7 @@ The query above retrieves a specific contest by its ID (1) with the query parame
 ```
 GET http://xcolab-contest-service/contests/456?lang=en
 ```
-The result of this request will be automatically converted to the `ContestDTO` type and returned by the `execute()` method. The name `xcolab-contest-service` is provided by the `ResourceEnum` implementation `ContestResource`. It is the service name, which is resolved behind the scenes through the Eureka service discovery, e.g. to `http://localhost:18085/contests/456?lang=en`. The resource name `/contests` is also defined in the `ContestResource` enum.
+The result of this request will be automatically converted to the `ContestDto` type and returned by the `execute()` method. The name `xcolab-contest-service` is provided by the `ResourceEnum` implementation `ContestResource`. It is the service name, which is resolved behind the scenes through the Eureka service discovery, e.g. to `http://localhost:18085/contests/456?lang=en`. The resource name `/contests` is also defined in the `ContestResource` enum.
 
 #### More complex: retrieve a filtered list of elements
 
