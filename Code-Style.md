@@ -65,7 +65,15 @@ There are also a few coding conventions to ensure predictability.
 
 Methods that retrieve an object are generally prefixed with `get`. Do not include parameters names in the method name, unless the type of a parameter is ambiguous and a different name is necessary to distinguish two overloaded methods (e.g. `getByProposalId(long)` and `getByContestId(long)`).
 
-## Method parameter order for handler methods
+## Method parameter order
+
+In general, parameter order should be consistent across the system as much as possible. Related methods should always have their parameters in the same order.
+
+A few guidelines:
+* Parameters that belong together should be logically grouped together, e.g. `activityCategory, categoryId, userId`
+* Grouped parameters should be in ascending order according to specificity (get more specific from left to right), e.g. `activityCategory, categoryId`
+
+### Handler methods
 
 A handler method inside a [Spring MVC controller](https://docs.spring.io/spring/docs/current/spring-framework-reference/html/mvc.html#mvc-controller) should follow the following order for parameters. Parameters that are not required should be skipped and additional parameters can be added at the end.
 
