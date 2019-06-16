@@ -9,6 +9,7 @@
    * [[Working with stylesheets]]
    * [[Working with microservices]]
    * [[Working with the database]]
+   * [[Working with Prometheus]]
    * [[Creating new icons]]
    * [[Internationalization: Working with i18n]]
 * **Contributing**
