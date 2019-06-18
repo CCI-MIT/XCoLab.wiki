@@ -1,6 +1,11 @@
 ## Initial Database Setup
+### Prerequisites
 
 ## Customization
+
+### Themes
+
+### Logos
 
 ### Configuration Attributes
 
