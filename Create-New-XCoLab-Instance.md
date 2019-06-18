@@ -1,1 +1,7 @@
-## Configuration Attributes
+## Initial Database Setup
+
+## Customization
+
+### Configuration Attributes
+
+### Contest Type Attributes
