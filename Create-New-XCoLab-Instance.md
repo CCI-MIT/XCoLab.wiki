@@ -1,12 +1,13 @@
 ## Initial Database Setup
 ### Prerequisites
 
-## Customization
+## Database Attributes
+### Configuration Attributes
 
+### Contest Type Attributes
+
+## Customization
 ### Themes
 
 ### Logos
 
-### Configuration Attributes
-
-### Contest Type Attributes
