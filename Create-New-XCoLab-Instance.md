@@ -54,3 +54,7 @@ Every time a change is made to the sass files, they need to be re-compiled to cs
 You can read more about stylesheets in the [Working with stylesheets](https://github.com/CCI-MIT/XCoLab/wiki/Working-with-stylesheets) guide.
 
 ### Images, Logos & Files
+#### Static Files
+Static files such as images, documents, css files, javascript files etc.. should be added in the folder `XCoLab/view/src/main/resources/static/`.
+
+#### Logos
