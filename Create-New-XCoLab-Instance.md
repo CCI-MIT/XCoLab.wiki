@@ -1,7 +1,10 @@
-## Initial Database Setup
-### Prerequisites
+## Prerequisites
+Before you start please make sure that you have gone over the following steps from the [Development Environment Setup](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup) page:
+- [Java](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup#java)
+- [MySQL](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup#mysql)
+- [Setup for Development](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup#setup-for-development)
 
-## Database Attributes
+## Database Customization
 ### Configuration Attributes
 
 Configuration attributes are used to tune different features throughout the CoLab. Each attribute has a default value. To override the default value, create a new entry in the `admin__configuration_attribute` database table.
@@ -21,26 +24,33 @@ Configuration attributes are used to tune different features throughout the CoLa
 
 ### Contest Type Attributes
 
-## Customization
+## Codebase Customization
 ### Themes
 Here are the steps to create a new custom theme for your XCoLab instance:
 
-1. Go to the file:
-```
-XCoLab/util/xcolab-utils/src/main/java/org/xcolab/util/enums/theme/ColabTheme.java
-```
+1. Go to the file `XCoLab/util/xcolab-utils/src/main/java/org/xcolab/util/enums/theme/ColabTheme.java`
 
-2. Create a new enum using the following constructor:
-```java
-ColabTheme(String primaryColorHex, int logoWidth, boolean hasCustomStylesheet)
-```
-where:
+2. Create a new enum using the constructor `ColabTheme(String primaryColorHex, int logoWidth, boolean hasCustomStylesheet)` where:
 - **primaryColorHex**: hexadecimal code of the platform primary color
 - **logoWidth**: width of the 
 - **hasCustomStylesheet**: enables a custom 
 
 ### Stylesheets
 
+The xCoLab platform uses [Sass](https://sass-lang.com/) to create stylesheets. To create a custom style:
+
+1. Create a new sass file under the folder `XCoLab/view/src/main/resources/static/sass/themes/`.
+2. Use the camel case version of the theme name to name the file. For example the _CLIMATE_COLAB_ theme should have the sass file name _climateColab.scss_.
+3. Import the base sass theme by adding the line `@import "../main";` to the top of your file.
+
+[optional] Override the base sass variables by adding the following steps:
+
+4. Create a new sass file under the folder `XCoLab/view/src/main/resources/static/sass/variables/`.
+5. Override the desired sass variables. You can check all the default values in the file `XCoLab/view/src/main/resources/static/sass/variables/_t-base.scss`.
+6. Import your variables by adding the line `@import ../variables/[file name];` at the top of your sass file, above the line inserted in step 3.
+
+Every time a change is made to the sass files, they need to be re-compiled to css. You can do so by changing directory to the View application `XCoLab/view` and running the `../mvnw compile` command.
+
 You can read more about stylesheets in the [Working with stylesheets](https://github.com/CCI-MIT/XCoLab/wiki/Working-with-stylesheets) guide.
 
-### Logos
+### Images, Logos & Files
