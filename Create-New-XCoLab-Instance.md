@@ -67,14 +67,14 @@ Theme logos can be created using the following steps:
 3. Create the following file structure, where colabName is the camel case version of the theme name:
 
 ```
-├── images
-│   ├── favicon
-│   │   └── ...
-│   ├── [colabName]-logo.png         (205px * 42px)
-│   ├── [colabName]-logo@2x.png      (410px * 84px)
-│   ├── [colabName]-logo@3x.png      (615px * 126px)
-│   ├── [colabName]-logo-big.png     (1200px * 630px)
-└── └── [colabName]-logo-square.png  (168px * 168px)
+└── images
+    ├── favicon
+    │   └── ...
+    ├── [colabName]-logo.png         (205px * 42px)
+    ├── [colabName]-logo@2x.png      (410px * 84px)
+    ├── [colabName]-logo@3x.png      (615px * 126px)
+    ├── [colabName]-logo-big.png     (1200px * 630px)
+    └── [colabName]-logo-square.png  (168px * 168px)
 ```
 
 The favicon folder can be created using a favicon generator like https://www.favicon-generator.org/.
