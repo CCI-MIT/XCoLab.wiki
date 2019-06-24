@@ -6,6 +6,7 @@
 * **Architecture**
    * [[Overview|XCoLab Architecture]]
 * **Guides**
+   * [[Create New XCoLab Instance]]
    * [[Working with stylesheets]]
    * [[Working with microservices]]
    * [[Working with the database]]
