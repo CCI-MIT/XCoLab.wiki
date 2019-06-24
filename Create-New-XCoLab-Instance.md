@@ -30,10 +30,7 @@ Here are the steps to create a new custom theme for your XCoLab instance:
 
 1. Go to the file `XCoLab/util/xcolab-utils/src/main/java/org/xcolab/util/enums/theme/ColabTheme.java`
 
-2. Create a new enum using the constructor `ColabTheme(String primaryColorHex, int logoWidth, boolean hasCustomStylesheet)` where:
-- **primaryColorHex**: hexadecimal code of the platform primary color
-- **logoWidth**: width of the 
-- **hasCustomStylesheet**: enables the import of a custom stylesheet
+2. Create a new enum using the constructor `ColabTheme(String primaryColorHex, int logoWidth, boolean hasCustomStylesheet)`.
 
 ### Stylesheets
 
