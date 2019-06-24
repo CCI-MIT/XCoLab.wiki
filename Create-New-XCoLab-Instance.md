@@ -67,8 +67,8 @@ Theme logos can be created using the following steps:
 3. Create the following file structure, where colabName is the camel case version of the theme name:
 
 ```
-└── images
-    ├── favicon
+└── images/
+    ├── favicon/
     │   └── ...
     ├── [colabName]-logo.png         (205px * 42px)
     ├── [colabName]-logo@2x.png      (410px * 84px)
