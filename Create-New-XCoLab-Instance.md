@@ -55,23 +55,27 @@ You can read more about stylesheets in the [Working with stylesheets](https://gi
 
 ### Images, Logos & Files
 #### Static Files
-Static files such as images, documents, css files, javascript files etc.. should be added in the folder `XCoLab/view/src/main/resources/static/`. The static files can then be referenced in the code by their directory after the static folder. For example, the static logo `XCoLab/view/src/main/resources/static/images/logos/mit-cci.png` can be referenced in the code as `/images/logos/mit-cci.png`.
+Static files such as images, documents, css files, javascript files etc.. should be added in the folder `XCoLab/view/src/main/resources/static/`. The static files can then be referenced in the code by their directory after the static folder.
+
+For example, the static logo `XCoLab/view/src/main/resources/static/images/logos/mit-cci.png` can be referenced in the code as `/images/logos/mit-cci.png`.
 
 #### Theme Logos
-/Users/mac/Documents/Projects/XCoLab/view/src/main/resources/static/themes/futuresColab/images
+
 Theme logos can be created using the following steps:
 1. Create a new folder under `XCoLab/view/src/main/resources/static/themes/`. Name the folder after the camel cased version of your theme name (see step 2 in the [Stylesheets](#stylesheets) section).
 2. Create a folder named `images/` under your newly created folder.
-3. Create the following file structure:
+3. Create the following file structure, where colabName is the camel case version of the theme name:
+
 ```
-images/
-    [colabName]-logo.png         _(205px * 42px)_
-    [colabName]-logo@2x.png      (410px * 84px)
-    [colabName]-logo@3x.png      (615px * 126px)
-    [colabName]-logo-big.png     (1200px * 630px)
-    [colabName]-logo-square.png  (168px * 168px)
-    favicon/
-        ...
+├── images
+│   ├── favicon
+│   │   └── ...
+│   ├── [colabName]-logo.png         (205px * 42px)
+│   ├── [colabName]-logo@2x.png      (410px * 84px)
+│   ├── [colabName]-logo@3x.png      (615px * 126px)
+│   ├── [colabName]-logo-big.png     (1200px * 630px)
+└── └── [colabName]-logo-square.png  (168px * 168px)
 ```
-...where colabName is the camel case version of the theme name. The favicon folder can be created using a favicon generator like https://www.favicon-generator.org/.
+
+The favicon folder can be created using a favicon generator like https://www.favicon-generator.org/.
 
