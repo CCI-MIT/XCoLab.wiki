@@ -33,7 +33,7 @@ Here are the steps to create a new custom theme for your XCoLab instance:
 2. Create a new enum using the constructor `ColabTheme(String primaryColorHex, int logoWidth, boolean hasCustomStylesheet)` where:
 - **primaryColorHex**: hexadecimal code of the platform primary color
 - **logoWidth**: width of the 
-- **hasCustomStylesheet**: enables a custom 
+- **hasCustomStylesheet**: enables the import of a custom stylesheet
 
 ### Stylesheets
 
@@ -55,6 +55,21 @@ You can read more about stylesheets in the [Working with stylesheets](https://gi
 
 ### Images, Logos & Files
 #### Static Files
-Static files such as images, documents, css files, javascript files etc.. should be added in the folder `XCoLab/view/src/main/resources/static/`.
+Static files such as images, documents, css files, javascript files etc.. should be added in the folder `XCoLab/view/src/main/resources/static/`. The static files can then be referenced in the code by their directory after the static folder. For example, the static logo `XCoLab/view/src/main/resources/static/images/logos/mit-cci.png` can be referenced in the code as `/images/logos/mit-cci.png`.
 
-#### Logos
+#### Theme Logos
+/Users/mac/Documents/Projects/XCoLab/view/src/main/resources/static/themes/futuresColab/images
+Theme logos can be created using the following steps:
+1. Create a new folder under `XCoLab/view/src/main/resources/static/themes/`. Name the folder after the camel cased version of your theme name (see step 2 in the [Stylesheets](#stylesheets) section).
+2. Create a folder named `images/` under your newly created folder.
+3. Create the following file structure:
+```
+images/
+    [colabName]-logo.png
+    [colabName]-logo@2x.png
+    [colabName]-logo@3x.png
+    [colabName]-logo-big.png
+    [colabName]-logo-square.png
+    favicon/
+        ...
+```
