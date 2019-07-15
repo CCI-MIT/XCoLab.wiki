@@ -8,4 +8,4 @@ We access the underlying MySQL database using [jOOQ](https://github.com/jOOQ/jOO
 
 ## Get Started
 
-Now it's time to improve the XCoLab! To get started with developing, follow the [Development Environment Setup](https://github.com/CCI-MIT/XCoLab/wiki/Development-Environment-Setup).
+Now it's time to improve the XCoLab! To get started with developing, follow the [Development Environment Setup](https://github.com/CCI-MIT/POGS/wiki/Development-Environment-Setup).
